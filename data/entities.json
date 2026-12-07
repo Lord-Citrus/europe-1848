@@ -1,0 +1,1294 @@
+{
+  "alawi_sultanate": {
+    "name": "Sultanate of Morocco",
+    "local_name": "الـمـمـلـكـة الـمـغـربـيـة",
+    "flag": "flags/alawi_sultanate.svg",
+    "parent": null,
+    "capital": "Fez (فاس)",
+    "government": "Independent Absolute Monarchy",
+    "ruler": "Sultan Abd al-Rahman",
+    "revolutionary_status": "Remained unaffected by European revolutions while recovering from recent French wars",
+    "summary": "The sultanate had no internal revolutions or  structural reforms. The central government focused entirely on economic stabilization and tribal pacification after its costly defeat by France in 1844, maintaining isolated neutrality from European affairs. ",
+    "key_events": [
+      "6 January: Spanish forces occupy the uninhabited Chafarinas Islands off Morocco's northern coast."
+    ]
+  },
+  "andorra": {
+    "name": "Principality of the Valleys of Andorra ",
+    "local_name": "Principat de les Valls d'Andorra",
+    "flag": "flags/andorra.png",
+    "parent": ["spain", "kingdom_of_france"],
+    "capital": "Andorra la Vella",
+    "government": "Co-Principality Joint Protectorate",
+    "ruler": "Simó de Guardiola y Hortoneda, Jacques-Charles Dupont de l'Eure",
+    "revolutionary_status": "Remained protected from European revolutions while maintaining strict neutrality through Spanish civil conflicts",
+    "summary": "The principality had no internal revolutions or structural reforms, instead acting as a neutral refugee hub for exiles fleeing Spain's Second Carlist War and French unrest. Its traditional council focused on preserving strict neutrality and border stability.",
+    "key_events": [
+      "11 November: Fromental Halévy's opera 'Le Val d'Andorre' premieres in Paris, bringing romanticized European attention to the isolated mountain principality."
+    ]
+  },
+  "austrian_empire": {
+    "name": "Austrian Empire",
+    "local_name": "Kaisertum Österreich",
+    "flag": "flags/austrian_empire.png",
+    "parent": null,
+    "capital": "Vienna (Wien)",
+    "government": "Independent Absolute Monarchy",
+    "ruler": "Emperor Ferdinand I (abdicated 2 December) to Emperor Franz Joseph I, Prince Klemens vonMetternich (resigned 13 March)",
+    "revolutionary_status": "Hit by liberal and nationalist revolutions across Vienna, Hungary, Bohemia, and northern Italy that forced the emperor to abdicate",
+    "summary": "The empire was hit by simultaneous liberal, constitutional, and nationalist uprisings across its multi-ethnic lands, forcing the collapse of Prince Metternich's conservative rule, the abolition of serfdom, and massive concessions in Hungary and northern Italy. The Habsburg monarchy crushed the uprisings before installing the young Emperor Franz Joseph I to restore central authority.",
+    "key_events": [
+      "13 March: Street demonstrations erupt in Vienna; State Chancellor Klemens von Metternich resigns and flees into exile.",
+      "15 March: Liberal mass protests in Pest and Buda force imperial acceptance of Hungary's revolutionary April Laws.",
+      "18–22 March: Five Days of Milan uprising drives Austrian Marshal Radetzky's forces out of Lombardy.",
+      "25 April: Emperor Ferdinand I issues the Pillersdorf Constitution, granting limited civil liberties and a parliamentary assembly.",
+      "12–17 June: Radical uprising in Prague is crushed by Austrian forces under Prince Windisch-Grätz.",
+      "25 July: Austrian forces defeat Sardinia-Piedmont at the Battle of Custoza, restoring Habsburg control over northern Italy.",
+      "7 September: The Austrian Reichstag abolishes serfdom and feudal peasant obligations across the empire.",
+      "6–31 October: Radical October Uprising breaks out in Vienna and is violently suppressed by imperial troops.",
+      "2 December: Emperor Ferdinand I abdicates in favor of his 18-year-old nephew, Franz Joseph I."
+    ]
+  },
+  "baden": {
+    "name": "Grand Duchy of Baden",
+    "local_name": "Großherzogtum Baden",
+    "flag": "flags/baden.png",
+    "parent": "german_confederation",
+    "capital": "Karlsruhe",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Grand Duke Leopold, Minister-President Karl Georg Hoffmann (from 9 March)",
+    "revolutionary_status": "Became the center of German radicalism, facing multiple armed republican revolts alongside early liberal concessions",
+    "summary": "The grand duchy was as the radical flashpoint of the German revolutions, quickly forcing Grand Duke Leopold to grant liberal concessions. Deep splits between moderates and republicans soon sparked two armed insurrections led by Friedrich Hecker and Gustav Struve, both crushed by federal troops.",
+    "key_events": [
+      "27 February: The Mannheim People's Assembly adopts the 'March Demands,' calling for freedom of the press, trial by jury, a people's militia, and a German parliament.",
+      "1–4 March: Mass demonstrations in Karlsruhe force Grand Duke Leopold to grant freedom of the press, abolish feudal dues, and appoint liberal ministers.",
+      "12–20 April: Friedrich Hecker leads an armed republican uprising from Konstanz (the Hecker Uprising), which is defeated by federal troops at the Battle of Kandern on 20 April.",
+      "21–24 September: Gustav Struve proclaims a German Republic in Lörrach during a second republican insurrection, which is crushed at the Battle of Staufen on 24 September."
+    ]
+  },
+  "belgium": {
+    "name": "Kingdom of Belgium",
+    "local_name": "Royaume de Belgique",
+    "flag": "flags/belgium.png",
+    "parent": null,
+    "capital": "Brussels (Bruxelles)",
+    "government": "Independent Constitutional Monarchy",
+    "ruler": "King Leopold I, Prime Minister Charles Rogier",
+    "revolutionary_status": "Avoided revolution through swift liberal electoral reforms while repelling an armed republican invasion from France",
+    "summary": "The kingdom successfully prevented revolutions after Charles Rogier lowered property qualifications and abolished newspaper taxes. Backed by unified constitutional support for King Leopold I, Belgian forces repelled a small republican invasion from France, preserving national stability.",
+    "key_events": [
+      "28 February: Liberal Prime Minister Charles Rogier introduces legislation to lower the voting tax threshold (cens) to the constitutional minimum, doubling the electorate.",
+      "12 March: Parliament passes the electoral reform bill, neutralizing domestic revolutionary agitation.",
+      "29 March: Belgian troops defeat the 'Belgian Legion,' an armed band of republican exiles crossing from France to proclaim a republic, at the Battle of Risquons-Tout."
+    ]
+  },
+  "bergedorf": {
+    "name": "Bergedorf",
+    "local_name": "Beiderstädtisches Amt Bergedorf",
+    "flag": "",
+    "parent": ["free_and_hanseatic_city_of_lubeck", "free_and_hanseatic_city_of_hamburg"],
+    "capital": "Bergedorf",
+    "government": "Condominium of Hamburg and Lübeck",
+    "ruler": "Joint administration by the Senates of Hamburg and Lübeck",
+    "revolutionary_status": "Followed the reform movements of Hamburg and Lübeck, which jointly ruled the district",
+    "summary": "The small district east of Hamburg had been jointly ruled by Hamburg and Lübeck since 1420, with each city sending a governor in turn. It had no revolution of its own in 1848, and its future was tied to the reform debates in both cities.",
+    "key_events": [
+      "1848: Bergedorf remains under joint Hamburg–Lübeck rule while both cities debate new constitutions."
+    ]
+  },
+  "bremen": {
+    "name": "Free Hanseatic City of Bremen",
+    "local_name": "Freie Hansestadt Bremen",
+    "flag": "flags/bremen.png",
+    "parent": "german_confederation",
+    "capital": "Bremen",
+    "government": "Sovereign Merchant Republic",
+    "ruler": "Mayor John Schmidt",
+    "revolutionary_status": "Experienced a peaceful March Revolution where mass petitions forced the Senate to concede democratic reforms and constituent elections",
+    "summary": "The free city had a peaceful March Revolution after mass protests forced its traditional patrician Senate to abolish its old oligarchic charter and accept liberal demands. Elected citizen representatives spent the rest of 1848 drafting a constitution, expanding political participation and civil liberties.",
+    "key_events": [
+      "6 March: Unrest breaks out during Rose Monday celebrations amid economic hardship and demands for constitutional reform.",
+      "8 March: Thousands gather on the Market Square as activist Johannes Rösing and the Bremer Bürgerverein present the 'March Petition' (Sturmpetition), forcing the Senate to grant freedom of the press, trial by jury, and popular representation.",
+      "19 April: Elections are held for a new, democratically elected Bürgerschaft (constituent assembly) to replace the old patrician council system.",
+      "2 June: The North German Artisans' Congress convenes in Bremen to demand economic protections and guild self-determination."
+    ]
+  },
+  "brunswick": {
+    "name": "Duchy of Brunswick",
+    "local_name": "Herzogtum Braunschweig",
+    "flag": "flags/brunswick.png",
+    "parent": "german_confederation",
+    "capital": "Brunswick (Braunschweig)",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Duke Wilhelm VIII, Minister of State Wilhelm von Schleinitz",
+    "revolutionary_status": "Experienced peaceful March demonstrations that made Duke Wilhelm grant press freedom, expand civil rights, and send troops to Holstein",
+    "summary": "The duchy avoided violence during the March revolts as Duke Wilhelm granted press freedom and judicial reforms, building on the liberal constitution Brunswick had already taken after its 1830 uprising. The government enacted civil rights expansions and elected deputies to the Frankfurt Parliament.",
+    "key_events": [
+      "4 March: Civic assemblies in Brunswick present liberal 'March Demands' calling for freedom of the press, trial by jury, and a German national parliament.",
+      "7 March: Duke William issues a decree abolishing press censorship and promising constitutional and judicial reforms, preventing violent unrest.",
+      "5 April: The United States officially recognizes Brunswick's consul-general in New York, establishing mutual diplomatic recognition.",
+      "23 May: A new liberal legal framework expands civil rights, legalizing mixed religious marriages and allowing Jewish citizens to acquire real property."
+    ]
+  },
+  "circassia": {
+    "name": "Circassia",
+    "local_name": "Адыгэ Хэку",
+    "flag": "flags/circassia.png",
+    "parent": null,
+    "capital": "Bighurqal (Быгъуркъал)",
+    "government": "Sovereign Republic",
+    "ruler": "Naib Muhammad Amin Asiyalav",
+    "revolutionary_status": "Unaffected by European liberal revolutions, instead undergoing an internal military and Islamic consolidation to resist Russian conquest",
+    "summary": "The confederation was untouched by European revolts, staying locked in the decades-long Russo-Circassian War against Russian imperialism. Following a request from the Abdzakh tribe for unified leadership, Imam Shamil sent Muhammad Amin in late 1848 to centralize Circassia's fragmented tribes.",
+    "key_events": [
+      "26 October: Imam Shamil appoints Muhammad Amin Asiyalav as his naib (deputy) in Circassia, arriving among the Abdzakh tribe to unite Circassian resistance against the Russian Empire."
+    ]
+  },
+  "crown_colony_of_malta": {
+    "name": "Crown Colony of Malta",
+    "local_name": "Colonia della Corona di Malta",
+    "flag": "flags/malta.png",
+    "parent": "united_kingdom_of_great_britain_and_ireland",
+    "capital": "Valletta",
+    "government": "Constitutional Monarchical Direct Colony",
+    "ruler": "Queen Victoria, Governor Richard More O'Ferrall",
+    "revolutionary_status": "Avoided domestic revolution while serving as a haven for Italian exiles and causing Governor O'Ferrall to draft a partially elected constitution",
+    "summary": "The British colony had no uprisings in 1848, instead becoming a major refuge for exiles fleeing the revolutions in the Italian states. Seeing growing desire for representation sparked by regional turmoil, Governor O'Ferrall negotiated constitutional reforms that created Malta's first partly elected Council of Government.",
+    "key_events": [
+      "10 July: Governor Sir Richard More O'Ferrall sends a pivotal dispatch to Colonial Secretary Earl Grey warning that revolutions in nearby Sicily and Italy have heightened Maltese demands for political representation.",
+      "December: Governor More O'Ferrall submits formal constitutional proposals to London to expand the Council of Government with elected Maltese members, laying the groundwork for the 1849 Constitution."
+    ]
+  },
+  "denmark": {
+    "name": "Kingdom of Denmark",
+    "local_name": "Kongeriget Danmark",
+    "flag": "flags/denmark.png",
+    "parent": null,
+    "capital": "Copenhagen (København)",
+    "government": "Independent Absolute Monarchy (transitioning to Constitutional Monarchy)",
+    "ruler": "King Frederick VII, Prime Minister Adam Wilhelm Moltke (from 22 March)",
+    "revolutionary_status": "Had a peaceful March Revolution that abolished royal absolutism and started a constituent assembly, while fighting a German nationalist uprising in Schleswig-Holstein",
+    "summary": "The kingdom ended centuries of royal absolutism during the March Revolution when King Frederick VII yielded to mass protests in Copenhagen and made a liberal cabinet. However, the new government's push to integrate Schleswig caused a pro-German rebellion and Prussian military intervention, catching Denmark in the First Schleswig War.",
+    "key_events": [
+      "20 January: King Christian VIII dies and is succeeded by his son, Frederick VII, who inherits mounting demands for constitutional reform and tensions over Schleswig-Holstein.",
+      "21 March: A peaceful mass march to Christiansborg Palace in Copenhagen forces King Frederick VII to dismiss his conservative cabinet and declare an end to royal absolutism.",
+      "24 March: Pro-German rebels form a provisional government in Kiel, sparking the First Schleswig War between Denmark and Prussia-backed German forces.",
+      "23 April: Prussian troops defeat the Danish army at the Battle of Schleswig, forcing a Danish retreat north.",
+      "26 August: Under international pressure from Britain and Russia, Prussia and Denmark sign the Armistice of Malmö, temporarily halting hostilities.",
+      "23 October: The Danish Constituent Assembly (Den Grundlovgivende Rigsforsamling) convenes in Copenhagen to draft a democratic constitution."
+    ]
+  },
+  "duchy_of_anhalt_bernburg": {
+    "name": "Duchy of Anhalt-Bernburg",
+    "local_name": "Herzogtum Anhalt-Bernburg",
+    "flag": "flags/anhalt.png",
+    "parent": "german_confederation",
+    "capital": "Bernburg",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Duke Alexander Karl, Minister of State Friedrich Wilhelm August von Kersten",
+    "revolutionary_status": "Had a constitutional revolution where a democratic parliament took power in October, only to be overridden under Prussian pressure.",
+    "summary": "The duchy saw a democratic parliament take executive authority in October after Duke Alexander Karl stalled on reforms. While the assembly passed a progressive constitutions, Prussian intervention dissolved the parliament.",
+    "key_events": [
+      "14 March: Acting on behalf of the incapacitated Duke Alexander Karl, the Privy Council issues a proclamation agreeing to consider citizens' demands for political reform.",
+      "3 April: The ducal government issues an electoral decree establishing universal, direct manhood suffrage to elect a constituent assembly.",
+      "8 May: The newly elected constituent Landtag, dominated by a democratic majority, convenes in the Green Hall of Bernburg Castle.",
+      "13 October: Following months of government stalling and street protests, the Landtag takes over executive authority as a parliamentary government.",
+      "31 October: The Landtag adopts a progressive democratic constitution establishing a parliamentary monarchy with simple-majority votes of no confidence.",
+      "14 December: Forced by a brutal Prussian invasion, the ducal court dissolves the assembly and imposes a more conservative constitution by decree."
+    ]
+  },
+  "duchy_of_anhalt_dessau": {
+    "name": "Duchy of Anhalt-Dessau",
+    "local_name": "Herzogtum Anhalt-Dessau",
+    "flag": "flags/anhalt.png",
+    "parent": "german_confederation",
+    "capital": "Dessau",
+    "government": "Sovereign Absolute Monarchy (Constitutional after 29 October)",
+    "ruler": "Duke Leopold IV, Minister of State Friedrich von Basedow (until 23 July) to August Habicht",
+    "revolutionary_status": "Experienced a peaceful constitutional revolution where Duke Leopold IV conceded universal suffrage and enacted one of Germany's most democratic constitutions.",
+    "summary": "The duchy had a peaceful March Revolution as Duke Leopold IV yielded to liberal demands, giving universal manhood suffrage and creating a parliament with Anhalt-Coethen in Dessau. The charter became one of the most progressive in Germany, abolishing noble privileges and ensuring full civil equality.",
+    "key_events": [
+      "23 March: Duke Leopold IV issues a decree promising popular representation to draft a constitution alongside neighboring Anhalt-Coethen.",
+      "11 April: The ducal government enacts a democratic electoral law establishing universal manhood suffrage for a constituent assembly.",
+      "31 July: The newly elected joint Landtag for Anhalt-Dessau and Anhalt-Coethen convenes in Dessau to deliberate on a constitution.",
+      "29 October: Duke Leopold IV signs and promulgates the Verfassungs-Urkunde für Anhalt-Dessau, establishing a democratic constitutional monarchy, abolishing noble privileges, and granting full Jewish emancipation."
+    ]
+  },
+  "duchy_of_anhalt_kothen": {
+    "name": "Duchy of Anhalt-Coethen",
+    "local_name": "Herzogtum Anhalt-Köthen",
+    "flag": "flags/anhalt.png",
+    "parent": "german_confederation",
+    "capital": "Coethen (Köthen)",
+    "government": "Sovereign Absolute Monarchy (Constitutional after 29 October)",
+    "ruler": "Duke Leopold IV, Minister of State Friedrich von Basedow (until 23 July) to August Habicht",
+    "revolutionary_status": "Experienced a peaceful constitutional revolution, sharing a joint constituent parliament and democratic constitution with Dessau.",
+    "summary": "The duchy's ducal line died out in late 1847, leaving Duke Leopold IV of Anhalt-Dessau to manage Coethen during the March revolts. Under his rule, Anhalt-Coethen elected a constituent parliament by universal manhood suffrage and enacting one of Germany's most progressive constitutions.",
+    "key_events": [
+      "23 March: Acting as regent for the extinct Coethen ducal line, Duke Leopold IV of Anhalt-Dessau promises popular representation to draft a shared constitution.",
+      "11 April: A democratic electoral decree establishes universal manhood suffrage to elect delegates for a joint constituent assembly.",
+      "31 July: Elected deputies from Anhalt-Coethen join Anhalt-Dessau in Dessau to open their joint constituent Landtag.",
+      "28 October: The joint Landtag approves the progressive constitution for Anhalt-Dessau and Anhalt-Coethen, abolishing noble privileges and establishing civil equality."
+    ]
+  },
+  "duchy_of_holstein": {
+    "name": "Duchy of Holstein",
+    "local_name": "Herzogtum Holstein",
+    "flag": "flags/schleswig_holstein.png",
+    "parent": ["denmark", "german_confederation"],
+    "capital": "Gluckstadt (Glückstadt), Kiel",
+    "government": "Autonomous Absolute Monarchy under Danish Crown (Constitutional after 15 September)",
+    "ruler": "Duke Frederick VII, Chairman Wilhelm Beseler (from 24 March)",
+    "revolutionary_status": "Erupted into a German nationalist uprising against Denmark, forming a joint Provisional Government and causing the First Schleswig War",
+    "summary": "The duchy had a German nationalist revolution in March 1848 when rebels in Kiel formed a Provisional Government to resist Danish integration, sparking the First Schleswig War. Backed by German Confederation troops, Holstein took a progressive constitution before the Armistice of Malmö forced a temporary truce.",
+    "key_events": [
+      "24 March: German nationalists in Kiel proclaim a Provisional Government of Schleswig-Holstein, renouncing Danish rule and seizing the fortress of Rendsburg.",
+      "12 April: The German Confederate Diet officially recognizes the provisional government and commissions Prussia to defend the duchies.",
+      "23 April: Combined Prussian and Schleswig-Holstein forces defeat the Danish army at the Battle of Schleswig.",
+      "26 August: Prussia and Denmark sign the Armistice of Malmö, temporarily halting fighting and dissolving the Kiel provisional government.",
+      "15 September: The Schleswig-Holstein Constituent Assembly adopts the democratic Fundamental Law (Staatsgrundgesetz) for both duchies.",
+      "22 October: A newly formed Joint Government (Gemeinsame Regierung) replaces the Provisional Government under the terms of the Malmö truce."
+    ]
+  },
+  "duchy_of_modena_and_reggio": {
+    "name": "Duchy of Modena and Reggio",
+    "local_name": "Ducato di Modena e Reggio",
+    "flag": "flags/modena.png",
+    "parent": null,
+    "capital": "Modena",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Duke Francis V (to 21 March, from 10 August), President Giuseppe Malmusi (21 March - 24 June)",
+    "revolutionary_status": "Erupted into a revolution that forced Duke Francis V into exile, uniting the duchy with Piedmont-Sardinia before Austrian troops restored ducal rule",
+    "summary": "The duchy had a sudden revolution in March when popular uprisings forced Duke Francis V into exile and replaced his reign with a liberal provisional government. After annexation into Piedmont-Sardinia in June, Modena wa recaptured by Austrian troops in August, restoring Francis V's rule.",
+    "key_events": [
+      "20–21 March: Popular uprisings in Modena and Reggio Emilia force Duke Francis V to flee to Austrian territory, leaving behind a short-lived regency.",
+      "21 March: Citizens establish a provisional government in Modena led by Giuseppe Malmusi, followed by a similar council in Reggio.",
+      "24 June: Following a popular petition for union with northern Italy, King Charles Albert of Sardinia-Piedmont sends a Royal Commissioner to formally annex the duchy.",
+      "9 August: After Piedmont's defeat at Custoza and the signing of the Armistice of Salasco, Duke Francis V returns to Modena backed by Austrian forces and restores absolutist rule."
+    ]
+  },
+  "duchy_of_parma_and_piacenza": {
+    "name": "Duchy of Parma and Piacenza",
+    "local_name": "Ducato di Parma e Piacenza",
+    "flag": "flags/parma.png",
+    "parent": null,
+    "capital": "Parma",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Duke Charles II (fled 9 April), President Luigi Santivale (9 April - 16 June)",
+    "revolutionary_status": "Erupted into a liberal revolution that forced Duke Charles II into exile, leading to a brief union with Piedmont-Sardinia before Austrian troops occupied the duchy",
+    "summary": "The duchy experienced a violent revolution in March 1848 when protests forced Duke Charles II to flee into exile and give power to a liberal provisional government. The citizens voted overwhelmingly to merge with the Kingdom of Sardinia, but Austrian forces invaded in August and put the duchy under military rule.",
+    "key_events": [
+      "20 March: Street fighting erupts in Parma between demonstrators and ducal troops, forcing Duke Charles II to suspend his Austrian alliance and appoint a liberal regency.",
+      "9 April: Duke Charles II flees Parma into exile in Saxony, leaving power to a liberal provisional government.",
+      "10 May: Piacenza votes overwhelmingly in a plebiscite for immediate annexation to the Kingdom of Sardinia-Piedmont, followed by Parma later that month.",
+      "16 June: The Sardinian parliament formally accepts the annexation of Parma and Piacenza into northern Italy.",
+      "18 August: Following the Armistice of Salasco, Austrian General Count Thurn occupies Parma and establishes a military government."
+    ]
+  },
+  "duchy_of_saxe_lauenburg": {
+    "name": "Duchy of Saxe-Lauenburg",
+    "local_name": "Herzogtum Sachsen-Lauenburg",
+    "flag": "flags/lauenburg.png",
+    "parent": ["denmark", "german_confederation"],
+    "capital": "Lauenburg",
+    "government": "Autonomous Absolute Monarchy under Danish Crown (Constitutional after 10 April)",
+    "ruler": "Duke Frederick VII, Governor Count Andreas von Bernstorff (from 10 April)",
+    "revolutionary_status": "Had a constitutional March Revolution that transformed its aristocracy into an elected parliament, while requesting Hanoverian peacekeeping troops to avoid Prussian annexation",
+    "summary": "The duchy had a peaceful constitutional shift during the March Revolution, turining its aristocratic estates into an elected parliament and passing a liberal Basic State Law. Caught in the First Schleswig War due to its personal union with Denmark, Saxe-Lauenburg got Hanoverian peacekeeping troops to prevent Prussian conquest.",
+    "key_events": [
+      "10 April: A provisional government decree expands the traditional Ritter- und Landschaft estates with elected urban and rural deputies, forming a transitional representative assembly (Landesversammlung).",
+      "14 May: The newly formed assembly adopts the Basic State Law (Staatsgrundgesetz), laying the legal foundation for a modern parliamentary constitution.",
+      "May–June: To prevent Prussian invasion while ruled in personal union by Danish King Frederick VII, the duchy requests Hanoverian troops to occupy and administer the territory on behalf of the German Confederation."
+    ]
+  },
+  "duchy_of_schleswig": {
+    "name": "Duchy of Schleswig",
+    "local_name": "Herzogtum Schleswig / Hertugdømmet Slesvig",
+    "flag": "flags/schleswig_holstein.png",
+    "parent": "denmark",
+    "capital": "Schleswig (Slesvig)",
+    "government": "Autonomous Absolute Monarchy under Danish Crown",
+    "ruler": "Duke Frederick VII, Chairman Wilhelm Beseler (from 24 March)",
+    "revolutionary_status": "Became the main battleground of the First Schleswig War as Danish and German nationalists fought over which nation the duchy belonged to",
+    "summary": "The duchy was at the center of the conflict between Danish and German nationalism, since its population was split between Danish and German speakers. The rebel government in Kiel claimed Schleswig together with Holstein, and Danish, Prussian, and federal German armies fought across its land until the Armistice of Malmö.",
+    "key_events": [
+      "24 March: German nationalists in Kiel proclaim a Provisional Government claiming both Schleswig and Holstein, rejecting Copenhagen's plan to bind Schleswig to Denmark.",
+      "9 April: The Danish army defeats Schleswig-Holstein rebel forces at the Battle of Bov near Flensburg.",
+      "23 April: Prussian and federal German troops defeat the Danes at the Battle of Schleswig and push north into Jutland.",
+      "5 June: Danish forces counterattack at the Battle of Dybbøl (Düppel), which ends without a clear winner.",
+      "26 August: The Armistice of Malmö halts the fighting and places Schleswig under a temporary joint administration."
+    ]
+  },
+  "electorate_of_hesse": {
+    "name": "Electorate of Hesse",
+    "local_name": "Kurfürstentum Hessen",
+    "flag": "flags/hesse_kassel.png",
+    "parent": "german_confederation",
+    "capital": "Kassel (Cassel)",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Elector Frederick William I, Minister Bernhard Eberhard (from March)",
+    "revolutionary_status": "Experienced a March Revolution in which threats of an uprising from the city of Hanau forced the unpopular Elector to accept liberal ministers",
+    "summary": "The electorate was ruled by Frederick William I, one of the most disliked princes in Germany, who resisted reform until radical citizens in Hanau threatened open revolt. He gave in to the March demands and appointed a liberal ministry, but continued to look for ways to undo the concessions.",
+    "key_events": [
+      "Early March: Mass meetings in Hanau and Kassel demand press freedom, trial by jury, a people's militia, and a German parliament.",
+      "March: Facing an ultimatum from Hanau and the threat of armed revolt, Elector Frederick William I accepts the March demands.",
+      "March: The Elector appoints a liberal March Ministry, with Bernhard Eberhard as its leading minister."
+    ]
+  },
+  "free_and_hanseatic_city_of_hamburg": {
+    "name": "Free and Hanseatic City of Hamburg",
+    "local_name": "Freie und Hansestadt Hamburg",
+    "flag": "flags/hamburg.png",
+    "parent": "german_confederation",
+    "capital": "Hamburg",
+    "government": "Sovereign Merchant Republic",
+    "ruler": "Mayor Johann Heinrich Bartels",
+    "revolutionary_status": "Experienced street protests that pushed its patrician Senate to accept an elected assembly to write a democratic constitution",
+    "summary": "The city-state saw growing protests against its old merchant-run constitution, which left most residents without a political voice. Under pressure, the Senate agreed to elections for a constituent assembly, while Hamburg's merchants also helped build the first ships of the new German federal navy.",
+    "key_events": [
+      "March: Crowds gather in Hamburg demanding press freedom and the replacement of the Senate's old patrician constitution.",
+      "14 June: The Frankfurt Parliament votes to create a German navy, and Hamburg becomes the base where its first warships are equipped.",
+      "September: The Senate agrees to elections for a constituent assembly (Konstituante) to draft a new constitution.",
+      "December: The elected constituent assembly opens, beginning work on a more democratic constitution for the city."
+    ]
+  },
+  "free_and_hanseatic_city_of_lubeck": {
+    "name": "Free and Hanseatic City of Lübeck",
+    "local_name": "Freie und Hansestadt Lübeck",
+    "flag": "flags/lubeck.png",
+    "parent": "german_confederation",
+    "capital": "Lübeck",
+    "government": "Sovereign Merchant Republic",
+    "ruler": "Mayor Christian Nicolaus von Evers",
+    "revolutionary_status": "Experienced a peaceful constitutional reform followed by riots in October when a new voting law kept most workers out of politics",
+    "summary": "The city-state replaced its old guild-based assemblies with a new constitution and an elected citizens' assembly in 1848. However, the voting law still favored wealthy citizens, which caused riots in October before order was restored.",
+    "key_events": [
+      "March: Citizens' meetings demand reform of the city's old constitution and wider political rights.",
+      "April: Lübeck adopts a new constitution that replaces the medieval guild assemblies with an elected Bürgerschaft.",
+      "9 October: Riots break out when the new assembly approves a voting system based on property, and the city's militia restores order."
+    ]
+  },
+  "free_city_of_frankfurt": {
+    "name": "Free City of Frankfurt",
+    "local_name": "Freie Stadt Frankfurt",
+    "flag": "flags/frankfurt.png",
+    "parent": "german_confederation",
+    "capital": "Frankfurt am Main",
+    "government": "Sovereign Merchant Republic",
+    "ruler": "Mayor Samuel Gottlieb Müller, Mayor Franz Karl Jäger",
+    "revolutionary_status": "Became the political center of the German revolution as host of the Frankfurt National Assembly, while facing a radical uprising in September",
+    "summary": "The city was the seat of the German Confederation's Federal Diet, which made it the natural meeting place for the first freely elected all-German parliament. The Frankfurt National Assembly met in St. Paul's Church from May, but in September the city was shaken by a violent uprising after parliament approved the Armistice of Malmö.",
+    "key_events": [
+      "31 March–3 April: The Pre-Parliament (Vorparlament) meets in Frankfurt and arranges elections for a German National Assembly.",
+      "18 May: The Frankfurt National Assembly opens in St. Paul's Church (Paulskirche).",
+      "29 June: The Assembly elects Archduke John of Austria as Imperial Regent (Reichsverweser) of a provisional German government.",
+      "18 September: Radicals angered by the Armistice of Malmö build barricades in Frankfurt and murder two conservative deputies before troops crush the uprising."
+    ]
+  },
+  "french_algeria": {
+    "name": "French Algeria",
+    "local_name": "Algérie française",
+    "flag": "flags/french_algeria.png",
+    "parent": "kingdom_of_france",
+    "capital": "Algiers (Alger)",
+    "government": "Colonial Territory (annexed into France on 4 November)",
+    "ruler": "Governor-General Henri d'Orléans, Duke of Aumale (until February), General Louis-Eugène Cavaignac (from February)",
+    "revolutionary_status": "Avoided revolution but was reshaped by the new French Republic, which abolished slavery and declared Algeria part of France",
+    "summary": "The colony had only recently been conquered, and its resistance leader Abd al-Qadir had surrendered in December 1847. After the February Revolution, the royal governor resigned, and the new republic declared Algeria an integral part of France and divided it into three French departments.",
+    "key_events": [
+      "February: After the fall of King Louis-Philippe, his son the Duke of Aumale resigns as Governor-General and leaves Algeria.",
+      "27 April: The French Republic abolishes slavery in all French colonies and territories, including Algeria.",
+      "4 November: The new French constitution declares Algeria an integral part of French territory.",
+      "9 December: Algeria is divided into three French departments: Algiers, Oran, and Constantine."
+    ]
+  },
+  "german_confederation": {
+    "name": "German Confederation",
+    "local_name": "Deutscher Bund",
+    "flag": "flags/germany.png",
+    "parent": null,
+    "capital": "Frankfurt am Main",
+    "government": "Independent Confederation of Sovereign States",
+    "ruler": "Federal Diet, Imperial Regent Archduke John of Austria (from 29 June), President Heinrich von Gagern",
+    "revolutionary_status": "Became the stage of the German revolutions, as the Frankfurt National Assembly tried to unite its states into one democratic German nation",
+    "summary": "The confederation of 39 German states was shaken by the March Revolutions, which forced its princes to accept liberal ministers and elections for an all-German parliament. The Frankfurt National Assembly created a provisional central government under Archduke John, and the old Federal Diet handed over its powers in July.",
+    "key_events": [
+      "9 March: The Federal Diet adopts black, red, and gold as the colors of the confederation.",
+      "31 March–3 April: The Pre-Parliament meets in Frankfurt and calls for elections to a German National Assembly.",
+      "18 May: The Frankfurt National Assembly opens in St. Paul's Church.",
+      "29 June: The Assembly elects Archduke John of Austria as Imperial Regent of a provisional German government.",
+      "12 July: The Federal Diet transfers its powers to the Imperial Regent and suspends its activities.",
+      "27 December: The Assembly publishes the Basic Rights of the German People, guaranteeing civil liberties across Germany."
+    ]
+  },
+  "gibraltar": {
+    "name": "Crown Colony of Gibraltar",
+    "local_name": "Colonia de la Corona de Gibraltar",
+    "flag": "flags/britain.png",
+    "parent": "united_kingdom_of_great_britain_and_ireland",
+    "capital": "Gibraltar",
+    "government": "Constitutional Monarchical Direct Colony",
+    "ruler": "Queen Victoria, Governor Sir Robert Wilson (to 12 December) to Sir Robert Gardiner",
+    "revolutionary_status": "Avoided revolution while serving as a heavily fortified British naval base at the entrance to the Mediterranean",
+    "summary": "The British colony was run as a military fortress, and its governor held almost complete authority. It had no uprisings in 1848, instead serving as a key base for the Royal Navy and a refuge for people escaping political unrest in neighboring Spain.",
+    "key_events": [
+      "12 December: Sir Robert Gardiner succeeds Sir Robert Wilson as Governor, continuing strict military rule over the fortress."
+    ]
+  },
+  "grand_duchy_of_finland": {
+    "name": "Grand Duchy of Finland",
+    "local_name": "Suomen suuriruhtinaskunta",
+    "flag": "flags/finland.png",
+    "parent": "russian_empire",
+    "capital": "Helsinki (Helsingfors)",
+    "government": "Autonomous Absolute Monarchy under Russian Crown",
+    "ruler": "Grand Duke Nicholas I, Governor-General Prince Alexander Menshikov",
+    "revolutionary_status": "Remained calm as Russian authorities tightened censorship to keep revolutionary ideas from spreading, while Finnish national feeling quietly grew",
+    "summary": "The grand duchy kept its own laws and institutions under the Russian emperor but had no revolution in 1848. Russian officials increased censorship out of fear of unrest, yet a student celebration in Helsinki that spring produced the song that later became Finland's national anthem.",
+    "key_events": [
+      "13 May: At a student spring celebration in Helsinki, Fredrik Pacius's song 'Vårt land' (Maamme) is performed for the first time; it later becomes Finland's national anthem.",
+      "1848: Russian authorities tighten censorship and watch universities closely to stop revolutionary ideas from Western Europe."
+    ]
+  },
+  "grand_duchy_of_hesse": {
+    "name": "Grand Duchy of Hesse",
+    "local_name": "Großherzogtum Hessen",
+    "flag": "flags/hesse_darmstadt.png",
+    "parent": "german_confederation",
+    "capital": "Darmstadt",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Grand Duke Louis II (died 16 June) to Grand Duke Louis III, Minister-President Heinrich von Gagern (5 March – May)",
+    "revolutionary_status": "Had a quick March Revolution in which the Grand Duke appointed the liberal leader Heinrich von Gagern, while peasants rose up against noble landlords",
+    "summary": "The grand duchy gave in to liberal demands early in March, when Grand Duke Louis II made his son co-regent and appointed Heinrich von Gagern to lead the government. Gagern soon left to become President of the Frankfurt National Assembly, while peasant revolts in the Odenwald forced the end of old feudal dues.",
+    "key_events": [
+      "5 March: Grand Duke Louis II names his son Louis co-regent and appoints the liberal Heinrich von Gagern as head of government.",
+      "March: Peasants in the Odenwald attack the offices of noble landlords and burn records of feudal dues.",
+      "19 May: Heinrich von Gagern is elected President of the Frankfurt National Assembly and leaves the Hessian government.",
+      "16 June: Grand Duke Louis II dies and his son becomes Grand Duke Louis III."
+    ]
+  },
+  "grand_duchy_of_mecklenburg_schwerin": {
+    "name": "Grand Duchy of Mecklenburg-Schwerin",
+    "local_name": "Großherzogtum Mecklenburg-Schwerin",
+    "flag": "flags/mecklenburg_schwerin.png",
+    "parent": "german_confederation",
+    "capital": "Schwerin",
+    "government": "Sovereign Absolute Monarchy (ruled with feudal estates)",
+    "ruler": "Grand Duke Frederick Francis II",
+    "revolutionary_status": "Experienced a peaceful March Revolution that forced the Grand Duke to agree to replace the medieval estates with an elected parliament",
+    "summary": "The grand duchy was still governed under a feudal system from 1755, which gave noble landowners most of the political power. In 1848 Grand Duke Frederick Francis II agreed to elections for a modern assembly, which met in Schwerin to replace the old estates with a democratic constitution.",
+    "key_events": [
+      "March: Mass petitions from towns across Mecklenburg demand press freedom, an end to noble privileges, and an elected parliament.",
+      "March: Grand Duke Frederick Francis II promises to replace the old estates with a representative constitution.",
+      "October: An elected constituent assembly (Abgeordnetenversammlung) opens in Schwerin to draft a modern constitution for Mecklenburg."
+    ]
+  },
+  "grand_duchy_of_mecklenburg_strelitz": {
+    "name": "Grand Duchy of Mecklenburg-Strelitz",
+    "local_name": "Großherzogtum Mecklenburg-Strelitz",
+    "flag": "flags/mecklenburg_strelitz.png",
+    "parent": "german_confederation",
+    "capital": "Neustrelitz",
+    "government": "Sovereign Absolute Feudal Monarchy",
+    "ruler": "Grand Duke George",
+    "revolutionary_status": "Faced the same demands for an elected parliament as its neighbor Schwerin, but its conservative Grand Duke resisted major reforms",
+    "summary": "The grand duchy shared Mecklenburg's old feudal estates with Mecklenburg-Schwerin, so the 1848 calls for an elected parliament affected both states. Grand Duke George reluctantly allowed elections to the joint constituent assembly in Schwerin, but he opposed any real limits on his power.",
+    "key_events": [
+      "March: Citizens in Neustrelitz and Neubrandenburg petition for press freedom and an elected parliament.",
+      "October: Deputies from Mecklenburg-Strelitz join the constituent assembly in Schwerin to discuss a common Mecklenburg constitution."
+    ]
+  },
+  "grand_duchy_of_tuscany": {
+    "name": "Grand Duchy of Tuscany",
+    "local_name": "Granducato di Toscana",
+    "flag": "flags/tuscany.png",
+    "parent": null,
+    "capital": "Florence (Firenze)",
+    "government": "Independent Absolute Monarchy (Constitutional after 17 February)",
+    "ruler": "Grand Duke Leopold II, Prime Ministers Giuseppe Montanelli and Francesco Domenico Guerrazzi (from 27 October)",
+    "revolutionary_status": "Granted a constitution early in the year and joined the war against Austria, before radicals took over the government in the autumn",
+    "summary": "The grand duchy was one of the more moderate Italian states, and Leopold II granted a constitution in February to avoid revolt. Tuscan volunteers fought Austria in Lombardy, and unrest in Livorno later forced the Grand Duke to accept a radical democratic government led by Montanelli and Guerrazzi.",
+    "key_events": [
+      "17 February: Grand Duke Leopold II grants a constitution (Statuto) creating an elected parliament.",
+      "29 May: Tuscan volunteers, including many university students, hold back Austrian troops at the Battle of Curtatone and Montanara.",
+      "August–September: Popular uprisings in the port of Livorno challenge the moderate government.",
+      "27 October: Leopold II appoints a democratic ministry led by Giuseppe Montanelli and Francesco Domenico Guerrazzi."
+    ]
+  },
+  "guernsey": {
+    "name": "Bailiwick of Guernsey",
+    "local_name": "Bailliage de Guernesey",
+    "flag": "flags/guernsey.png",
+    "parent": "united_kingdom_of_great_britain_and_ireland",
+    "capital": "St Peter Port",
+    "government": "Self-Governing Crown Dependency",
+    "ruler": "Queen Victoria, Bailiff Peter Stafford Carey",
+    "revolutionary_status": "Remained untouched by revolution, keeping its traditional self-government under the British Crown",
+    "summary": "The island was not part of the United Kingdom but belonged to the British Crown, governing itself through its own parliament, the States of Deliberation. Although it lay close to revolutionary France, Guernsey saw no uprisings in 1848 and kept its old institutions unchanged.",
+    "key_events": [
+      "February–March: News of the February Revolution arrives from nearby France, but Guernsey's government and laws remain unchanged."
+    ]
+  },
+  "hanover": {
+    "name": "Kingdom of Hanover",
+    "local_name": "Königreich Hannover",
+    "flag": "flags/hanover.png",
+    "parent": "german_confederation",
+    "capital": "Hanover (Hannover)",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "King Ernest Augustus, Ministers Alexander von Bennigsen and Johann Stüve (from 20 March)",
+    "revolutionary_status": "Avoided violent revolution as the conservative King Ernest Augustus accepted a liberal ministry and constitutional reforms",
+    "summary": "The kingdom was ruled by King Ernest Augustus, who had cancelled a liberal constitution in 1837. Facing protests in March, he appointed a liberal ministry and accepted reforms, while Hanoverian troops fought in Schleswig-Holstein and occupied Lauenburg.",
+    "key_events": [
+      "March: Demonstrations in Hanover, Göttingen, and other towns demand press freedom and political reforms.",
+      "20 March: King Ernest Augustus appoints a liberal March Ministry led by Alexander von Bennigsen and Johann Stüve.",
+      "April: Hanoverian troops join federal German forces fighting Denmark in Schleswig-Holstein.",
+      "5 September: A new law reforms the constitution, strengthening parliament and extending civil rights."
+    ]
+  },
+  "hesse_homburg": {
+    "name": "Landgraviate of Hesse-Homburg",
+    "local_name": "Landgrafschaft Hessen-Homburg",
+    "flag": "flags/hesse_homburg.png",
+    "parent": "german_confederation",
+    "capital": "Homburg vor der Höhe",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Landgrave Gustav (died 8 September) to Landgrave Ferdinand",
+    "revolutionary_status": "Experienced peaceful demands for reform that pushed its ruler to promise a constitution",
+    "summary": "The small landgraviate near Frankfurt was swept up in the March demands for press freedom and a constitution. Its rulers agreed to reforms, and the state elected a deputy to the Frankfurt National Assembly, while Landgrave Gustav's death in September brought his brother Ferdinand to power.",
+    "key_events": [
+      "March: Citizens of Homburg present petitions for press freedom and a written constitution.",
+      "8 September: Landgrave Gustav dies and is succeeded by his brother Ferdinand."
+    ]
+  },
+  "hohenzollern_hechingen": {
+    "name": "Principality of Hohenzollern-Hechingen",
+    "local_name": "Fürstentum Hohenzollern-Hechingen",
+    "flag": "flags.hohenzollern.png",
+    "parent": "german_confederation",
+    "capital": "Hechingen",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Prince Frederick William Constantine",
+    "revolutionary_status": "Faced peasant unrest and demands for reform that pushed its prince toward handing his small state over to Prussia",
+    "summary": "The tiny principality in southern Germany saw peasants and townspeople demand an end to feudal dues and more political rights. Its prince struggled to keep control and, like his relative in Sigmaringen, soon decided to give his lands to the Kingdom of Prussia.",
+    "key_events": [
+      "March: Peasants and townspeople demand the abolition of feudal dues and the right to elect a parliament.",
+      "1848: Prince Frederick William Constantine accepts reforms but begins negotiating to hand the principality to Prussia, which happens in 1849."
+    ]
+  },
+  "hohenzollern_sigmaringen": {
+    "name": "Principality of Hohenzollern-Sigmaringen",
+    "local_name": "Fürstentum Hohenzollern-Sigmaringen",
+    "flag": "flags/hohenzollern.png",
+    "parent": "german_confederation",
+    "capital": "Sigmaringen",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Prince Charles (abdicated 27 August) to Prince Charles Anthony",
+    "revolutionary_status": "Experienced unrest that led its ruling prince to abdicate in favor of his son",
+    "summary": "The principality saw protests and demands for reform spread from neighboring Baden and Württemberg. Prince Charles gave up the throne in August, and his son Charles Anthony soon decided that the small state could only stay safe by joining Prussia.",
+    "key_events": [
+      "March: Unrest spreads from Baden, with demands for press freedom, lower taxes, and the end of feudal dues.",
+      "27 August: Prince Charles abdicates in favor of his son, Charles Anthony."
+    ]
+  },
+  "isle_of_man": {
+    "name": "Isle of Man",
+    "local_name": "Ellan Vannin",
+    "flag": "flags/britain.png",
+    "parent": "united_kingdom_of_great_britain_and_ireland",
+    "capital": "Castletown (Balley Chashtal)",
+    "government": "Self-Governing Crown Dependency",
+    "ruler": "Queen Victoria (as Lord of Mann), Lieutenant Governor Charles Hope",
+    "revolutionary_status": "Avoided revolution and kept its self-governing parliament, the Tynwald, unchanged",
+    "summary": "The island belonged to the British Crown but was not part of the United Kingdom, governing itself through the ancient Tynwald. It had no uprisings in 1848, although reformers continued to criticize the House of Keys for choosing its own members instead of being elected by the people.",
+    "key_events": [
+      "1848: The House of Keys continues to fill its own seats, a system reformers oppose until popular elections are introduced in 1866."
+    ]
+  },
+  "jersey": {
+    "name": "Bailiwick of Jersey",
+    "local_name": "Bailliage de Jersey",
+    "flag": "flags/britain.png",
+    "parent": "united_kingdom_of_great_britain_and_ireland",
+    "capital": "Saint Helier",
+    "government": "Self-Governing Crown Dependency",
+    "ruler": "Queen Victoria (as Duke of Normandy), the States of Jersey",
+    "revolutionary_status": "Remained untouched by revolution while lying just off the coast of revolutionary France",
+    "summary": "The island belonged to the British Crown but governed itself through its own parliament, the States of Jersey. Despite being only a few miles from France, it had no uprisings in 1848, and in the following years it became a refuge for French political exiles.",
+    "key_events": [
+      "February–March: News of the February Revolution arrives from nearby France, but Jersey's government and laws remain unchanged."
+    ]
+  },
+  "kingdom_of_bavaria": {
+    "name": "Kingdom of Bavaria",
+    "local_name": "Königreich Bayern",
+    "flag": "flags/bavaria.png",
+    "parent": "german_confederation",
+    "capital": "Munich (München)",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "King Ludwig I (abdicated 20 March) to King Maximilian II",
+    "revolutionary_status": "Experienced protests in Munich, partly caused by the King's scandal with the dancer Lola Montez, that forced King Ludwig I to abdicate",
+    "summary": "The kingdom was already in crisis before March because of King Ludwig I's relationship with the dancer Lola Montez, whom he had made a countess. Protests in Munich forced her out of the country and pushed the King to promise reforms, but he chose to abdicate in favor of his son Maximilian II.",
+    "key_events": [
+      "11 February: Riots in Munich force King Ludwig I to send Lola Montez out of the city.",
+      "4 March: Crowds storm the Munich armory, demanding liberal reforms.",
+      "6 March: King Ludwig I issues a proclamation promising press freedom, a new electoral law, and other reforms.",
+      "20 March: Ludwig I abdicates in favor of his son, who becomes King Maximilian II.",
+      "4 June: New laws abolish feudal dues and the nobility's legal powers over peasants."
+    ]
+  },
+  "kingdom_of_france": {
+    "name": "Kingdom of France",
+    "local_name": "Royaume de France",
+    "flag": "flags/kingdom_of_france.png",
+    "parent": null,
+    "capital": "Paris",
+    "government": "Independent Constitutional Monarchy (Republic after 24 February)",
+    "ruler": "King Louis-Philippe I (abdicated 24 February), General Louis-Eugène Cavaignac (from 28 June), President Louis-Napoléon Bonaparte (from 20 December)",
+    "revolutionary_status": "Overthrew its monarchy in the February Revolution and created the Second Republic, starting the wave of revolutions across Europe",
+    "summary": "The kingdom's July Monarchy collapsed in February when banned political banquets turned into street fighting in Paris, forcing King Louis-Philippe to abdicate. The new Second Republic introduced universal male suffrage and abolished slavery, but it crushed a workers' uprising in June and elected Louis-Napoléon Bonaparte as president.",
+    "key_events": [
+      "22–24 February: The February Revolution breaks out in Paris; King Louis-Philippe abdicates and the Second Republic is proclaimed.",
+      "23 April: Elections with universal male suffrage choose a Constituent Assembly.",
+      "27 April: The Provisional Government abolishes slavery in all French colonies.",
+      "23–26 June: The June Days uprising of Paris workers is crushed by General Cavaignac.",
+      "4 November: The Constituent Assembly adopts the constitution of the Second Republic.",
+      "10 December: Louis-Napoléon Bonaparte is elected President of the Republic by a large majority."
+    ]
+  },
+  "kingdom_of_greece": {
+    "name": "Kingdom of Greece",
+    "local_name": "Βασίλειον τῆς Ἑλλάδος",
+    "flag": "flags/greece.png",
+    "parent": null,
+    "capital": "Athens (Ἀθῆναι)",
+    "government": "Independent Constitutional Monarchy",
+    "ruler": "King Otto, Prime Ministers Kitsos Tzavelas (to March), Georgios Kountouriotis (March – October), Konstantinos Kanaris (from October)",
+    "revolutionary_status": "Avoided revolution, though frequent changes of government showed the political instability under King Otto",
+    "summary": "The kingdom had received a constitution after a revolt in 1843, but King Otto still controlled politics through his ministers. Greece had no uprising in 1848, but it changed prime ministers twice that year, while many Greeks hoped the European turmoil would help them free Greek lands still under Ottoman rule.",
+    "key_events": [
+      "March: Georgios Kountouriotis replaces Kitsos Tzavelas as Prime Minister.",
+      "October: Naval hero Konstantinos Kanaris becomes Prime Minister."
+    ]
+  },
+  "kingdom_of_poland": {
+    "name": "Kingdom of Poland",
+    "local_name": "Królestwo Polskie",
+    "flag": "flags/poland.png",
+    "parent": "russian_empire",
+    "capital": "Warsaw (Warszawa)",
+    "government": "Autonomous Absolute Monarchy under Russian Crown (under military rule)",
+    "ruler": "King Nicholas I (Emperor of Russia), Viceroy Ivan Paskevich",
+    "revolutionary_status": "Stayed under strict Russian military control and had no uprising, while Polish revolts broke out in Prussian and Austrian Poland",
+    "summary": "The kingdom, often called Congress Poland, had lost most of its self-government after the failed uprising of 1830–31. In 1848 Russia kept a large army in the country, so while Poles rose up in Prussian Posen and Austrian Galicia, Russian Poland stayed quiet.",
+    "key_events": [
+      "March: Russia moves large numbers of troops into Poland to stop revolution from spreading from Prussia and Austria.",
+      "1848: Polish volunteers from Russian Poland cross the border to join uprisings in Prussian Posen and Austrian Galicia."
+    ]
+  },
+  "kingdom_of_portugal": {
+    "name": "Kingdom of Portugal",
+    "local_name": "Reino de Portugal",
+    "flag": "flags/portugal.png",
+    "parent": null,
+    "capital": "Lisbon (Lisboa)",
+    "government": "Independent Constitutional Monarchy",
+    "ruler": "Queen Maria II, Prime Minister Duke of Saldanha",
+    "revolutionary_status": "Avoided revolution, as the country was still recovering from its own civil war of 1846–47",
+    "summary": "The kingdom had just ended the Patuleia civil war in 1847 with help from Britain and Spain, which left its people tired of fighting. The government of the Duke of Saldanha used censorship and the army to keep the European revolutions from spreading to Portugal.",
+    "key_events": [
+      "1848: The Duke of Saldanha's government stays in power, using censorship and the army to prevent new unrest after the civil war."
+    ]
+  },
+  "kingdom_of_prussia": {
+    "name": "Kingdom of Prussia",
+    "local_name": "Königreich Preußen",
+    "flag": "flags/prussia.png",
+    "parent": null,
+    "capital": "Berlin",
+    "government": "Independent Absolute Monarchy (Constitutional after 5 December)",
+    "ruler": "King Frederick William IV, Minister-Presidents Ludolf Camphausen (from 29 March) to Count Frederick William of Brandenburg (from 8 November)",
+    "revolutionary_status": "Hit by bloody street fighting in Berlin that forced the King to accept a parliament, before the army restored royal control in November",
+    "summary": "The kingdom faced violent street fighting in Berlin in March, which forced King Frederick William IV to withdraw his troops and promise a constitution. A Prussian National Assembly met in Berlin, but in November the King sent the army back into the city and later imposed his own constitution.",
+    "key_events": [
+      "18–19 March: Barricade fighting in Berlin between citizens and the army kills hundreds, and the King orders his troops out of the city.",
+      "21 March: Frederick William IV rides through Berlin wearing the black, red, and gold colors of German unity.",
+      "April–May: A Polish uprising in the Grand Duchy of Posen is crushed by Prussian troops.",
+      "22 May: The elected Prussian National Assembly opens in Berlin to draft a constitution.",
+      "10 November: General Wrangel's troops march back into Berlin and the King moves the Assembly out of the city.",
+      "5 December: The King dissolves the Assembly and imposes his own constitution by decree."
+    ]
+  },
+  "kingdom_of_sardinia": {
+    "name": "Kingdom of Sardinia",
+    "local_name": "Regno di Sardegna",
+    "flag": "flags/sardinia.png",
+    "parent": null,
+    "capital": "Turin (Torino)",
+    "government": "Independent Absolute Monarchy (Constitutional after 4 March)",
+    "ruler": "King Charles Albert, Prime Minister Cesare Balbo (from 16 March)",
+    "revolutionary_status": "Granted a lasting constitution and led the Italian war against Austria, but was defeated at Custoza",
+    "summary": "The kingdom, also called Piedmont-Sardinia, granted the Statuto Albertino in March, a constitution that later became the basis of the Kingdom of Italy. King Charles Albert declared war on Austria to drive it out of northern Italy, but after early victories his army was defeated at Custoza and forced into an armistice.",
+    "key_events": [
+      "4 March: King Charles Albert grants the Statuto Albertino, creating a constitutional monarchy with an elected parliament.",
+      "23 March: Sardinia declares war on Austria in support of the uprisings in Milan and Venice, starting the First Italian War of Independence.",
+      "30 May: Sardinian forces win the Battle of Goito, and the Austrian fortress of Peschiera surrenders the same day.",
+      "24–25 July: Austrian Marshal Radetzky defeats the Sardinian army at the Battle of Custoza.",
+      "9 August: Sardinia signs the Armistice of Salasco, withdrawing from Lombardy."
+    ]
+  },
+  "kingdom_of_saxony": {
+    "name": "Kingdom of Saxony",
+    "local_name": "Königreich Sachsen",
+    "flag": "flags/saxony.png",
+    "parent": "german_confederation",
+    "capital": "Dresden",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "King Frederick Augustus II, Minister Alexander Braun (from 16 March)",
+    "revolutionary_status": "Had a peaceful March Revolution in which the King appointed liberal ministers, while Saxon democrats became leaders of the national movement",
+    "summary": "The kingdom saw large protests in Leipzig and Dresden that forced King Frederick Augustus II to dismiss his conservative government and appoint a liberal March Ministry. Saxony became a stronghold of democrats, including Robert Blum of Leipzig, whose execution in Vienna in November shocked all of Germany.",
+    "key_events": [
+      "Early March: Mass meetings in Leipzig demand press freedom, an elected German parliament, and new ministers.",
+      "16 March: King Frederick Augustus II appoints a liberal March Ministry under Alexander Braun.",
+      "9 November: Robert Blum, a Saxon deputy to the Frankfurt Parliament, is executed by Austrian troops after the October Uprising in Vienna.",
+      "December: Elections under a new, wider voting law give democrats a large majority in the Saxon parliament."
+    ]
+  },
+  "kingdom_of_the_netherlands": {
+    "name": "Kingdom of the Netherlands",
+    "local_name": "Koningrijk der Nederlanden",
+    "flag": "flags/netherlands.png",
+    "parent": null,
+    "capital": "Amsterdam (government seat in The Hague)",
+    "government": "Independent Constitutional Monarchy",
+    "ruler": "King William II, constitutional commission led by Johan Rudolph Thorbecke",
+    "revolutionary_status": "Avoided revolution when King William II suddenly agreed to a liberal constitution written by Johan Rudolph Thorbecke",
+    "summary": "The kingdom avoided violent revolution after King William II, frightened by events in Paris and Berlin, agreed almost overnight to major constitutional reform. The new constitution written by Thorbecke made ministers responsible to parliament and created the basis of Dutch parliamentary democracy.",
+    "key_events": [
+      "13 March: King William II tells foreign diplomats he has changed from 'very conservative to very liberal' in a single night and agrees to reform.",
+      "17 March: The King appoints a commission led by Johan Rudolph Thorbecke to write a new constitution.",
+      "24 March: Riots break out in Amsterdam and are quickly put down.",
+      "3 November: The new constitution takes effect, making ministers responsible to parliament and introducing direct elections to the lower house."
+    ]
+  },
+  "kingdom_of_the_two_sicilies": {
+    "name": "Kingdom of the Two Sicilies",
+    "local_name": "Regno delle Due Sicilie",
+    "flag": "flags/sicily.png",
+    "parent": null,
+    "capital": "Naples (Napoli)",
+    "government": "Independent Absolute Monarchy (Constitutional after 10 February)",
+    "ruler": "King Ferdinand II",
+    "revolutionary_status": "Saw the first revolution of 1848 in Palermo, followed by a constitution in Naples and a Sicilian war for independence",
+    "summary": "The kingdom began the European revolutions when Palermo rose up in January, forcing King Ferdinand II to grant a constitution. Sicily declared itself independent, but Ferdinand restored his power in Naples in May and bombarded Messina in September, earning the nickname 'King Bomba'.",
+    "key_events": [
+      "12 January: An uprising in Palermo begins the Sicilian revolution, the first of the 1848 revolutions in Europe.",
+      "10 February: King Ferdinand II grants a constitution for the whole kingdom.",
+      "13 April: The Sicilian parliament declares King Ferdinand II deposed and Sicily independent.",
+      "15 May: Royal troops crush street fighting in Naples, and Ferdinand begins to undo his reforms.",
+      "September: Neapolitan forces bombard and capture Messina, earning Ferdinand the nickname 'King Bomba'."
+    ]
+  },
+  "liechtenstein": {
+    "name": "Principality of Liechtenstein",
+    "local_name": "Fürstentum Liechtenstein",
+    "flag": "flags/liechtenstein.png",
+    "parent": "german_confederation",
+    "capital": "Vaduz",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Prince Alois II",
+    "revolutionary_status": "Experienced a peaceful reform movement that demanded a constitution and sent a deputy to the Frankfurt National Assembly",
+    "summary": "The small principality was ruled from Vienna by Prince Alois II, who rarely visited. In 1848 its people demanded a constitution and fewer feudal burdens, and the historian Peter Kaiser represented Liechtenstein in the Frankfurt National Assembly.",
+    "key_events": [
+      "March: Residents meet and demand a constitution, lower taxes, and an end to feudal dues.",
+      "May: Peter Kaiser takes his seat in the Frankfurt National Assembly as Liechtenstein's deputy.",
+      "1848: A constitutional council drafts reform proposals, and Prince Alois II grants limited changes."
+    ]
+  },
+  "luxembourg": {
+    "name": "Grand Duchy of Luxembourg",
+    "local_name": "Groussherzogtum Lëtzebuerg",
+    "flag": "flags/luxembourg.png",
+    "parent": ["kingdom_of_the_netherlands", "german_confederation"],
+    "capital": "Luxembourg City (Lëtzebuerg)",
+    "government": "Sovereign Constitutional Monarchy in personal union with the Netherlands",
+    "ruler": "Grand Duke William II (King of the Netherlands), Gaspard-Théodore-Ignace de la Fontaine (from 1 August)",
+    "revolutionary_status": "Experienced peaceful protests that led to its first liberal constitution, written by an elected assembly",
+    "summary": "The grand duchy was ruled by the Dutch king but was also a member of the German Confederation. After protests in March, an elected constituent assembly wrote a liberal constitution guaranteeing civil rights, and Luxembourg sent deputies to the Frankfurt National Assembly.",
+    "key_events": [
+      "March: Protests in Luxembourg and other towns demand press freedom and a liberal constitution.",
+      "April: An elected constituent assembly meets in Ettelbruck and Luxembourg City to write a new constitution.",
+      "9 July: Grand Duke William II approves the liberal Constitution of 1848.",
+      "1 August: Gaspard-Théodore-Ignace de la Fontaine becomes the first head of the new constitutional government."
+    ]
+  },
+  "nassau": {
+    "name": "Duchy of Nassau",
+    "local_name": "Herzogtum Nassau",
+    "flag": "flags/nassau.png",
+    "parent": "german_confederation",
+    "capital": "Wiesbaden",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Duke Adolphe, Minister August Hergenhahn (from March)",
+    "revolutionary_status": "Had one of the earliest March Revolutions in Germany, as Duke Adolphe accepted his people's demands in front of a crowd in Wiesbaden",
+    "summary": "The duchy was among the first German states to give in to the March demands, when a large crowd gathered at the ducal palace in Wiesbaden. Duke Adolphe accepted press freedom and other reforms and appointed the liberal August Hergenhahn to lead his government.",
+    "key_events": [
+      "2 March: Citizens in Wiesbaden draw up a list of demands, including press freedom, a people's militia, and a German parliament.",
+      "4 March: Before thousands of people outside his palace, Duke Adolphe accepts the demands.",
+      "March: The Duke appoints the liberal lawyer August Hergenhahn to lead a new government."
+    ]
+  },
+  "oldenburg": {
+    "name": "Grand Duchy of Oldenburg",
+    "local_name": "Großherzogtum Oldenburg",
+    "flag": "flags/oldenburg.png",
+    "parent": "german_confederation",
+    "capital": "Oldenburg",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Grand Duke Augustus",
+    "revolutionary_status": "Experienced a peaceful March Revolution in which the Grand Duke agreed to give the country its first constitution",
+    "summary": "The grand duchy was one of the few German states without any constitution before 1848. Grand Duke Augustus responded to peaceful demands by agreeing to an elected assembly, which spent the rest of the year writing the constitution that took effect in early 1849.",
+    "key_events": [
+      "March: Citizens present petitions asking for press freedom and a written constitution.",
+      "March: Grand Duke Augustus promises a constitution and calls elections for a constituent assembly.",
+      "September: The elected assembly opens in Oldenburg to draft the grand duchy's first constitution."
+    ]
+  },
+  "ottoman_empire": {
+    "name": "Ottoman Empire",
+    "local_name": "دولتْ علیّه عثمانیّه",
+    "flag": "flags/ottomans.png",
+    "parent": null,
+    "capital": "Constantinople (Kostantiniyye)",
+    "government": "Independent Absolute Monarchy",
+    "ruler": "Sultan Abdulmejid I, Grand Vizier Mustafa Reşid Pasha",
+    "revolutionary_status": "Avoided revolution at its center but faced a nationalist revolution in Wallachia, which it crushed together with Russia",
+    "summary": "The empire was in the middle of the Tanzimat reforms, which aimed to modernize its government and laws. It had no revolution in its heartland, but when Wallachia rose up, Ottoman troops occupied Bucharest in September while Russia occupied Moldavia.",
+    "key_events": [
+      "June: A liberal revolution in Wallachia overthrows Prince Gheorghe Bibescu, challenging Ottoman authority.",
+      "July: Russian troops enter Moldavia, pressuring the Ottoman government to act against the Wallachian revolution.",
+      "25 September: Ottoman troops under Fuad Effendi enter Bucharest and end the Wallachian revolutionary government."
+    ]
+  },
+  "papal_states": {
+    "name": "Papal States",
+    "local_name": "Stato Pontificio",
+    "flag": "flags/papal_states.png",
+    "parent": null,
+    "capital": "Rome (Roma)",
+    "government": "Independent Absolute Theocracy (Constitutional after 14 March)",
+    "ruler": "Pope Pius IX, Minister Pellegrino Rossi (assassinated 15 November)",
+    "revolutionary_status": "Granted a constitution early in the year, but the murder of its chief minister in November forced Pope Pius IX to flee Rome",
+    "summary": "The Papal States were led by Pius IX, who was first seen as a reforming pope and granted a constitution in March. His refusal to join the war against Austria turned many Italians against him, and after his minister Pellegrino Rossi was murdered, the Pope fled Rome in disguise.",
+    "key_events": [
+      "14 March: Pope Pius IX grants a constitution (Statuto) creating an elected chamber.",
+      "29 April: Pius IX declares he will not go to war against Catholic Austria, disappointing Italian nationalists.",
+      "15 November: Chief Minister Pellegrino Rossi is stabbed to death on the steps of the Palazzo della Cancelleria in Rome.",
+      "24 November: Pius IX flees Rome in disguise to Gaeta in the Kingdom of the Two Sicilies."
+    ]
+  },
+  "persia": {
+    "name": "Sublime State of Persia",
+    "local_name": "دولت علیّه ایران",
+    "flag": "flags/persia.png",
+    "parent": null,
+    "capital": "Tehran (تهران)",
+    "government": "Independent Absolute Monarchy",
+    "ruler": "Mohammad Shah Qajar (died September) to Naser al-Din Shah Qajar, Chief Minister Amir Kabir (from October)",
+    "revolutionary_status": "Unaffected by European revolutions, instead going through a change of shah and the rise of the Babi religious movement",
+    "summary": "The Qajar state was untouched by events in Europe, but 1848 was still a year of major change. Mohammad Shah died in September and the young Naser al-Din Shah came to power with Amir Kabir as his reforming chief minister, while the new Babi movement spread and alarmed religious leaders.",
+    "key_events": [
+      "June–July: Followers of the Bab gather at the Conference of Badasht, announcing their break from Islamic law.",
+      "July: The Bab is put on trial before religious scholars in Tabriz.",
+      "September: Mohammad Shah Qajar dies, leaving the throne to his 17-year-old son Naser al-Din.",
+      "October: Naser al-Din Shah is crowned and appoints Amir Kabir as chief minister to begin reforms."
+    ]
+  },
+  "prince_bishopric_of_montenegro": {
+    "name": "Prince-Bishopric of Montenegro",
+    "local_name": "Митрополство Црногорско",
+    "flag": "flags/montenegro.png",
+    "parent": null,
+    "capital": "Cetinje (Цетиње)",
+    "government": "Independent Theocratic Monarchy",
+    "ruler": "Prince-Bishop Petar II Petrović-Njegoš",
+    "revolutionary_status": "Avoided revolution but openly supported the South Slav national movement in the Austrian Empire",
+    "summary": "The mountain state was ruled by Prince-Bishop Petar II Petrović-Njegoš, both its religious leader and one of the greatest Serbian poets. Montenegro stayed out of the fighting in 1848, but Njegoš welcomed the South Slav movement and offered support to Ban Josip Jelačić of Croatia.",
+    "key_events": [
+      "1848: Njegoš writes to Ban Josip Jelačić of Croatia, expressing support for South Slav unity and the Serbs of southern Hungary."
+    ]
+  },
+  "principality_of_lippe": {
+    "name": "Principality of Lippe",
+    "local_name": "Fürstentum Lippe",
+    "flag": "flags/lippe.png",
+    "parent": "german_confederation",
+    "capital": "Detmold",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Prince Leopold II",
+    "revolutionary_status": "Experienced a peaceful March Revolution that brought press freedom and a more democratic parliament",
+    "summary": "The small principality saw peaceful demands for reform after news of the revolutions reached Detmold. Prince Leopold II agreed to press freedom and a new electoral law, and Lippe elected a deputy to the Frankfurt National Assembly.",
+    "key_events": [
+      "March: Citizens of Detmold and other towns petition for press freedom and a reformed parliament.",
+      "March: Prince Leopold II grants press freedom and promises a more democratic electoral law."
+    ]
+  },
+  "principality_of_moldavia": {
+    "name": "Principality of Moldavia",
+    "local_name": "Țara Moldovei",
+    "flag": "flags/moldavia.png",
+    "parent": "ottoman_empire",
+    "capital": "Iași (Iassy)",
+    "government": "Autonomous Absolute Monarchy under Ottoman Suzerainty and Russian Protection",
+    "ruler": "Prince Mihail Sturdza",
+    "revolutionary_status": "Saw a short-lived liberal movement in April that was quickly crushed by Prince Sturdza, followed by Russian occupation",
+    "summary": "The principality was ruled by Prince Mihail Sturdza under Ottoman overlordship and strong Russian influence. Liberal young nobles presented a petition for reform in April, but Sturdza arrested or exiled them, and Russian troops entered Moldavia in the summer.",
+    "key_events": [
+      "8 April: Liberal nobles and intellectuals meet at the Petersburg Hotel in Iași and adopt a petition demanding reforms.",
+      "April: Prince Mihail Sturdza arrests many of the petitioners and forces others into exile.",
+      "July: Russian troops occupy Moldavia to stop revolutionary ideas from spreading.",
+      "August: Exiled leader Mihail Kogălniceanu publishes the program 'Wishes of the National Party in Moldavia', calling for reform and union with Wallachia."
+    ]
+  },
+  "principality_of_monaco": {
+    "name": "Principality of Monaco",
+    "local_name": "Principauté de Monaco",
+    "flag": "flags/monaco.png",
+    "parent": "kingdom_of_sardinia",
+    "capital": "Monaco",
+    "government": "Autonomous Absolute Monarchy under Sardinian Protection",
+    "ruler": "Prince Florestan",
+    "revolutionary_status": "Lost most of its land when the towns of Menton and Roquebrune revolted against the prince and declared themselves free cities",
+    "summary": "The principality was a protectorate of the Kingdom of Sardinia and made most of its money from taxes on Menton and Roquebrune. Angered by those taxes, both towns revolted in March, declared themselves free cities under Sardinian protection, and left Prince Florestan with only the town of Monaco.",
+    "key_events": [
+      "March: The towns of Menton and Roquebrune rise up against Prince Florestan's taxes and declare themselves free cities.",
+      "1848: The Free Cities of Menton and Roquebrune place themselves under the protection of the Kingdom of Sardinia."
+    ]
+  },
+  "principality_of_reuss_gera": {
+    "name": "Principality of Reuss Younger Line",
+    "local_name": "Fürstentum Reuß jüngerer Linie",
+    "flag": "flags/reuss_gera.png",
+    "parent": "german_confederation",
+    "capital": "Gera",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Prince Heinrich LXII",
+    "revolutionary_status": "Experienced March demands for reform in its industrial towns, leading to limited concessions from Prince Heinrich LXII",
+    "summary": "The principality's textile towns, especially Gera, had a growing working and middle class that supported the 1848 demands. Prince Heinrich LXII agreed to press freedom and political reforms, and the state elected a deputy to the Frankfurt National Assembly.",
+    "key_events": [
+      "March: Citizens of Gera and Schleiz petition Prince Heinrich LXII for press freedom and an elected parliament.",
+      "March: The prince grants press freedom and promises political reforms."
+    ]
+  },
+  "principality_of_reuss_greiz": {
+    "name": "Principality of Reuss Elder Line",
+    "local_name": "Fürstentum Reuß älterer Linie",
+    "flag": "flags/reuss_greiz.png",
+    "parent": "german_confederation",
+    "capital": "Greiz",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Prince Heinrich XX",
+    "revolutionary_status": "Faced March demands for reform but remained one of the most conservative states in Germany under Prince Heinrich XX",
+    "summary": "The small principality was ruled by Prince Heinrich XX, one of the most conservative German princes. He accepted only limited changes in 1848 and returned to strict rule as soon as the revolutions lost strength.",
+    "key_events": [
+      "March: Citizens of Greiz demand press freedom and political reform, and Prince Heinrich XX makes limited concessions."
+    ]
+  },
+  "principality_of_schwarzburg_rudolstadt": {
+    "name": "Principality of Schwarzburg-Rudolstadt",
+    "local_name": "Fürstentum Schwarzburg-Rudolstadt",
+    "flag": "flags/schwarzburg.png",
+    "parent": "german_confederation",
+    "capital": "Rudolstadt",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Prince Frederick Günther",
+    "revolutionary_status": "Experienced a peaceful March Revolution in which the prince accepted press freedom and parliamentary reform",
+    "summary": "The Thuringian principality saw peaceful protests in March that pushed Prince Frederick Günther to grant press freedom and reform its parliament. The state also elected a deputy to the Frankfurt National Assembly.",
+    "key_events": [
+      "March: Citizens of Rudolstadt present petitions demanding press freedom and political reform.",
+      "March: Prince Frederick Günther grants press freedom and agrees to a more democratic parliament."
+    ]
+  },
+  "principality_of_schwarzburg_sondershausen": {
+    "name": "Principality of Schwarzburg-Sondershausen",
+    "local_name": "Fürstentum Schwarzburg-Sondershausen",
+    "flag": "flags/schwarzburg.png",
+    "parent": "german_confederation",
+    "capital": "Sondershausen",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Prince Günther Frederick Charles II",
+    "revolutionary_status": "Experienced peaceful March demands that led the prince to grant press freedom and promise a constitution",
+    "summary": "The Thuringian principality joined the March movement with peaceful petitions for press freedom and a constitution. Prince Günther Frederick Charles II agreed to reforms, and an elected assembly began work on a new constitution.",
+    "key_events": [
+      "March: Citizens petition Prince Günther Frederick Charles II for press freedom and a written constitution.",
+      "1848: An elected assembly is called to draft a new constitution for the principality."
+    ]
+  },
+  "principality_of_serbia": {
+    "name": "Principality of Serbia",
+    "local_name": "Кнежевина Србија",
+    "flag": "flags/serbia.png",
+    "parent": "ottoman_empire",
+    "capital": "Belgrade (Београд)",
+    "government": "Autonomous Constitutional Monarchy under Ottoman Suzerainty",
+    "ruler": "Prince Alexander Karađorđević, Interior Minister Ilija Garašanin",
+    "revolutionary_status": "Avoided revolution at home but sent volunteers to help the Serbs of southern Hungary in their uprising against Hungarian rule",
+    "summary": "The principality governed itself under Ottoman overlordship and was led by Prince Alexander Karađorđević and his minister Ilija Garašanin. In 1848 Serbia supported the Serbs of the Austrian Empire, who declared Serbian Vojvodina, by sending volunteers under Stevan Knićanin.",
+    "key_events": [
+      "13–15 May: At the May Assembly in Sremski Karlovci, Serbs in southern Hungary proclaim Serbian Vojvodina.",
+      "June: Serbian volunteers led by Stevan Knićanin cross into Vojvodina to fight Hungarian forces.",
+      "July: The St. Peter's Day Assembly meets in Kragujevac to discuss Serbia's government and its support for the Vojvodina Serbs."
+    ]
+  },
+  "principality_of_wallachia": {
+    "name": "Principality of Wallachia",
+    "local_name": "Țara Românească",
+    "flag": "flags/wallachia.png",
+    "parent": "ottoman_empire",
+    "capital": "Bucharest (București)",
+    "government": "Autonomous Absolute Monarchy under Ottoman Suzerainty and Russian Protection (Provisional Government from June)",
+    "ruler": "Prince Gheorghe Bibescu (abdicated 25 June), Provisional Government led by Metropolitan Neofit",
+    "revolutionary_status": "Erupted into a liberal national revolution that overthrew the prince, before Ottoman and Russian troops crushed it in September",
+    "summary": "The principality had a liberal revolution in June when young reformers announced the Islaz Proclamation, demanding equal rights, the end of serf-like labor, and freedom from Russian control. Prince Bibescu abdicated and a provisional government took power, but Ottoman troops entered Bucharest in September and Russian forces soon followed.",
+    "key_events": [
+      "21 June: Revolutionaries read the Islaz Proclamation, calling for equal rights, land reform, and an elected assembly.",
+      "25 June: Prince Gheorghe Bibescu abdicates and leaves the country, and a provisional government takes power in Bucharest.",
+      "25 September: Ottoman troops enter Bucharest, defeating the city's firefighters at the Battle of Dealul Spirii.",
+      "27 September: Russian troops cross into Wallachia, ending the revolution and forcing its leaders into exile."
+    ]
+  },
+  "pyrmont": {
+    "name": "Principality of Pyrmont",
+    "local_name": "Fürstentum Pyrmont",
+    "flag": "flags/germany.png",
+    "parent": "german_confederation",
+    "capital": "Bad Pyrmont",
+    "government": "Sovereign Constitutional Monarchy in personal union with Waldeck",
+    "ruler": "Prince George Victor (under the regency of his mother, Princess Emma)",
+    "revolutionary_status": "Shared the peaceful reform movement of Waldeck, gaining press freedom and a more democratic parliament",
+    "summary": "The small spa principality was ruled together with Waldeck by the young Prince George Victor, whose mother Emma governed as regent. It followed Waldeck's peaceful path in 1848, with press freedom granted and plans for a joint democratic constitution.",
+    "key_events": [
+      "March: Citizens of Pyrmont join Waldeck's petitions for press freedom and political reform."
+    ]
+  },
+  "russian_empire": {
+    "name": "Russian Empire",
+    "local_name": "Российская империя",
+    "flag": "flags/russia.png",
+    "parent": null,
+    "capital": "Saint Petersburg (Санкт-Петербург)",
+    "government": "Independent Absolute Monarchy",
+    "ruler": "Emperor Nicholas I",
+    "revolutionary_status": "Avoided revolution through strict censorship and military force, acting as the main defender of monarchy in Europe",
+    "summary": "The empire was ruled by Nicholas I, who saw himself as the protector of Europe's monarchies against revolution. Russia stayed calm in 1848 thanks to heavy censorship and police control, and it sent troops into Moldavia and Wallachia to crush the Romanian revolution.",
+    "key_events": [
+      "26 March: Emperor Nicholas I issues a manifesto warning that revolution threatens Russia and promising to defend the empire.",
+      "April: The government creates the Buturlin Committee, a secret body that sharply increases censorship.",
+      "Summer: A severe cholera epidemic kills hundreds of thousands of people across the empire.",
+      "July: Russian troops enter Moldavia, and later Wallachia, to crush the Romanian revolutionary movement."
+    ]
+  },
+  "san_marino": {
+    "name": "Most Serene Republic of San Marino",
+    "local_name": "Serenissima Repubblica di San Marino",
+    "flag": "flags/san_marino.png",
+    "parent": null,
+    "capital": "City of San Marino",
+    "government": "Independent Republic",
+    "ruler": "Captains Regent (two heads of state elected every six months)",
+    "revolutionary_status": "Avoided revolution and kept its neutrality while surrounded by the unrest of the Papal States",
+    "summary": "The tiny republic, one of the oldest in the world, was completely surrounded by the Papal States. It stayed neutral during the turmoil of 1848, keeping its traditional government led by two Captains Regent.",
+    "key_events": [
+      "1848: San Marino stays neutral as revolution spreads through the surrounding Papal States."
+    ]
+  },
+  "saxe_altenburg": {
+    "name": "Duchy of Saxe-Altenburg",
+    "local_name": "Herzogtum Sachsen-Altenburg",
+    "flag": "flags/saxe.png",
+    "parent": "german_confederation",
+    "capital": "Altenburg",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Duke Joseph (abdicated 30 November) to Duke George",
+    "revolutionary_status": "Experienced strong democratic protests that led to reforms and the abdication of Duke Joseph",
+    "summary": "The duchy had an active democratic movement that pushed Duke Joseph to grant reforms in March. Continuing unrest weakened his position, and in November he abdicated in favor of his brother George.",
+    "key_events": [
+      "March: Protests in Altenburg force Duke Joseph to accept press freedom and appoint liberal ministers.",
+      "30 November: Duke Joseph abdicates, and his brother George becomes duke."
+    ]
+  },
+  "saxe_coburg_and_gotha": {
+    "name": "Duchy of Saxe-Coburg and Gotha",
+    "local_name": "Herzogtum Sachsen-Coburg und Gotha",
+    "flag": "flags/saxe.png",
+    "parent": "german_confederation",
+    "capital": "Coburg and Gotha",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Duke Ernest II",
+    "revolutionary_status": "Experienced a peaceful March Revolution led by a liberal duke who supported German unity",
+    "summary": "The duchy was ruled by Ernest II, brother of Prince Albert of Britain, who was one of the few German princes to openly support German unity. He accepted the March demands without violence and backed the Frankfurt National Assembly.",
+    "key_events": [
+      "March: Duke Ernest II grants press freedom and other liberal reforms after peaceful petitions.",
+      "1848: Ernest II supports the Frankfurt National Assembly and the idea of a united German state."
+    ]
+  },
+  "saxe_meiningen": {
+    "name": "Duchy of Saxe-Meiningen",
+    "local_name": "Herzogtum Sachsen-Meiningen",
+    "flag": "flags/saxe.png",
+    "parent": "german_confederation",
+    "capital": "Meiningen",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Duke Bernhard II",
+    "revolutionary_status": "Experienced peaceful March demands that led the conservative duke to grant limited reforms",
+    "summary": "The Thuringian duchy saw peaceful petitions for press freedom and political reform in March. Duke Bernhard II, a conservative ruler, accepted some changes but opposed more radical demands.",
+    "key_events": [
+      "March: Citizens of Meiningen and Hildburghausen petition Duke Bernhard II for press freedom and political reform.",
+      "March: The duke grants press freedom and limited reforms."
+    ]
+  },
+  "saxe_weimar_eisenach": {
+    "name": "Grand Duchy of Saxe-Weimar-Eisenach",
+    "local_name": "Großherzogtum Sachsen-Weimar-Eisenach",
+    "flag": "flags/swe.png",
+    "parent": "german_confederation",
+    "capital": "Weimar",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "Grand Duke Charles Frederick, Minister Oskar von Wydenbrugk (from March)",
+    "revolutionary_status": "Had a peaceful March Revolution in which the Grand Duke appointed liberal ministers and expanded civil rights",
+    "summary": "The grand duchy, home of Goethe's Weimar, already had one of the oldest German constitutions. In March Grand Duke Charles Frederick quickly accepted liberal demands and brought the reformer Oskar von Wydenbrugk into government.",
+    "key_events": [
+      "March: Protests in Weimar and Jena demand press freedom and liberal ministers.",
+      "March: Grand Duke Charles Frederick appoints Oskar von Wydenbrugk and other liberals to the government."
+    ]
+  },
+  "schaumburg_lippe": {
+    "name": "Principality of Schaumburg-Lippe",
+    "local_name": "Fürstentum Schaumburg-Lippe",
+    "flag": "flags/schaumburg.png",
+    "parent": "german_confederation",
+    "capital": "Bückeburg",
+    "government": "Sovereign Absolute Monarchy",
+    "ruler": "Prince George William",
+    "revolutionary_status": "Faced March demands for a constitution, which its elderly prince accepted only partly",
+    "summary": "The small principality was ruled by Prince George William, who had governed since 1787. In 1848 his subjects demanded press freedom and a modern constitution, and the prince agreed to limited reforms.",
+    "key_events": [
+      "March: Citizens of Bückeburg and Stadthagen petition Prince George William for press freedom and a constitution."
+    ]
+  },
+  "spain": {
+    "name": "Kingdom of Spain",
+    "local_name": "Reino de España",
+    "flag": "flags/spain.png",
+    "parent": null,
+    "capital": "Madrid",
+    "government": "Independent Constitutional Monarchy",
+    "ruler": "Queen Isabella II, Prime Minister Ramón María Narváez",
+    "revolutionary_status": "Avoided revolution as Prime Minister Narváez quickly crushed uprisings in Madrid and ruled with emergency powers",
+    "summary": "The kingdom was led by the strong-handed General Narváez, who received emergency powers from parliament in March. He crushed two uprisings in Madrid and others in the provinces, while the Second Carlist War continued in Catalonia.",
+    "key_events": [
+      "March: The Cortes grant Prime Minister Narváez emergency powers and suspend constitutional guarantees.",
+      "26 March: A progressive and republican uprising in Madrid is crushed by the army.",
+      "7 May: A second uprising in Madrid, involving army units, is defeated.",
+      "May: Spain expels the British ambassador, Henry Bulwer, accusing him of supporting the rebels."
+    ]
+  },
+  "sweden_norway": {
+    "name": "United Kingdoms of Sweden and Norway",
+    "local_name": "Förenade konungarikena Sverige och Norge",
+    "flag": "flags/sweden_norway.png",
+    "parent": null,
+    "capital": "Stockholm (Sweden), Christiania (Norway)",
+    "government": "Independent Constitutional Monarchy (personal union)",
+    "ruler": "King Oscar I",
+    "revolutionary_status": "Experienced riots in Stockholm that were put down by the army, while King Oscar I helped Denmark in the First Schleswig War",
+    "summary": "The union of Sweden and Norway saw riots in Stockholm in March, which the army ended with deadly force. King Oscar I supported Denmark against Prussia by sending troops to the island of Funen and helped arrange the Armistice of Malmö, while in Norway Marcus Thrane began the first workers' movement.",
+    "key_events": [
+      "18–19 March: The March Riots break out in Stockholm, and soldiers fire on crowds, killing about 18 people.",
+      "June: Swedish troops are sent to the Danish island of Funen to support Denmark against Prussia.",
+      "26 August: The armistice ending the first phase of the Schleswig War is signed in the Swedish city of Malmö.",
+      "December: Marcus Thrane founds a workers' association in Drammen, beginning Norway's labor movement."
+    ]
+  },
+  "switzerland": {
+    "name": "Swiss Confederation",
+    "local_name": "Schweizerische Eidgenossenschaft",
+    "flag": "flags/switzerland.png",
+    "parent": null,
+    "capital": "Bern (federal city from 28 November)",
+    "government": "Independent Federal Republic (from 12 September)",
+    "ruler": "Federal Council, President of the Confederation Jonas Furrer (from 16 November)",
+    "revolutionary_status": "Turned its loose league of cantons into a modern federal state with a democratic constitution, the only lasting success of 1848",
+    "summary": "The confederation had just ended the Sonderbund War of 1847 between liberal and Catholic conservative cantons. In 1848 it adopted a federal constitution that created a national parliament and government, while a revolution in Neuchâtel ended Prussian rule there.",
+    "key_events": [
+      "1 March: Republicans in Neuchâtel overthrow the rule of the King of Prussia and proclaim a republic.",
+      "12 September: The Swiss Federal Constitution is adopted, creating a modern federal state.",
+      "16 November: The first Federal Council is elected, with Jonas Furrer as President of the Confederation.",
+      "28 November: Bern is chosen as the seat of the federal government."
+    ]
+  },
+  "united_kingdom_of_great_britain_and_ireland": {
+    "name": "United Kingdom of Great Britain and Ireland",
+    "local_name": "United Kingdom of Great Britain and Ireland",
+    "flag": "flags/britain.png",
+    "parent": null,
+    "capital": "London",
+    "government": "Independent Constitutional Monarchy",
+    "ruler": "Queen Victoria, Prime Minister Lord John Russell",
+    "revolutionary_status": "Avoided revolution as the Chartist movement failed to win reforms and a small Irish uprising was quickly defeated",
+    "summary": "The kingdom avoided the revolutions sweeping Europe, though the Chartists held a large rally in London to demand voting rights for all men. In Ireland, suffering from the Great Famine, the Young Irelanders attempted a rebellion in July that was quickly crushed.",
+    "key_events": [
+      "3 March: King Louis-Philippe of France arrives in England as an exile after the February Revolution.",
+      "10 April: The Chartists hold a mass meeting on Kennington Common in London and deliver a petition for voting rights to Parliament.",
+      "22 April: Parliament passes the Treason Felony Act to punish calls for rebellion.",
+      "29 July: The Young Irelander Rebellion is defeated at Ballingarry, County Tipperary."
+    ]
+  },
+  "united_states_of_the_ionian_islands": {
+    "name": "United States of the Ionian Islands",
+    "local_name": "Ἡνωμένον Κράτος τῶν Ἰονίων Νήσων",
+    "flag": "flags/usii.png",
+    "parent": "united_kingdom_of_great_britain_and_ireland",
+    "capital": "Corfu (Κέρκυρα)",
+    "government": "British Protectorate",
+    "ruler": "Queen Victoria (as Protector), Lord High Commissioner Lord Seaton",
+    "revolutionary_status": "Saw growing demands for union with Greece and a short uprising on Cephalonia, while British authorities granted limited reforms",
+    "summary": "The islands were a British protectorate with their own government, but real power lay with the British Lord High Commissioner. In 1848 Lord Seaton granted press freedom and other reforms, which allowed calls for union with Greece to grow, and an armed uprising broke out on Cephalonia.",
+    "key_events": [
+      "1848: Lord High Commissioner Lord Seaton introduces press freedom and electoral reforms.",
+      "September: Armed peasants and radicals attack Argostoli on Cephalonia, demanding union with Greece, but the revolt is quickly put down."
+    ]
+  },
+  "waldeck": {
+    "name": "Principality of Waldeck",
+    "local_name": "Fürstentum Waldeck",
+    "flag": "flags/germany.png",
+    "parent": "german_confederation",
+    "capital": "Arolsen",
+    "government": "Sovereign Constitutional Monarchy in personal union with Pyrmont",
+    "ruler": "Prince George Victor (under the regency of his mother, Princess Emma)",
+    "revolutionary_status": "Experienced a peaceful March Revolution that brought press freedom and an elected assembly to write a new constitution",
+    "summary": "The principality was governed by Princess Emma as regent for her young son George Victor. In 1848 she accepted peaceful demands for press freedom and an elected assembly, which began work on a democratic constitution adopted the following year.",
+    "key_events": [
+      "March: Citizens of Arolsen and Korbach petition for press freedom and political reform.",
+      "1848: An elected assembly meets to draft a new constitution for Waldeck and Pyrmont."
+    ]
+  },
+  "wurttemberg": {
+    "name": "Kingdom of Württemberg",
+    "local_name": "Königreich Württemberg",
+    "flag": "flags/wurttemberg.png",
+    "parent": "german_confederation",
+    "capital": "Stuttgart",
+    "government": "Sovereign Constitutional Monarchy",
+    "ruler": "King William I, Minister Friedrich Römer (from 9 March)",
+    "revolutionary_status": "Had a peaceful March Revolution in which King William I appointed a liberal ministry and accepted the March demands",
+    "summary": "The kingdom saw large peaceful meetings demanding liberal reforms, while peasants in the Hohenlohe region attacked noble estates. King William I appointed the liberal Friedrich Römer to lead the government, which granted press freedom and ended feudal dues.",
+    "key_events": [
+      "Early March: Mass meetings in Stuttgart and other towns demand press freedom and a German parliament.",
+      "March: Peasants in the Hohenlohe region attack noble castles and burn records of feudal dues.",
+      "9 March: King William I appoints a liberal March Ministry led by Friedrich Römer.",
+      "April: New laws abolish feudal dues and expand civil rights."
+    ]
+  }
+}

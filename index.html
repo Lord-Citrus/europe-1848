@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Europe in 1848 – The Springtime of Nations</title>
+
+  <!-- Leaflet: the mapping library (its stylesheet first, then its JavaScript) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Our own styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Europe in 1848</h1>
+    <p>The Revolutions of 1848 – the Springtime of Nations</p>
+  </header>
+
+  <main>
+    <!-- Leaflet draws the map inside this empty div -->
+    <div id="map"></div>
+
+    <!-- The information panel. script.js fills it in when you click an entity. -->
+    <aside id="info-panel">
+      <div id="info-placeholder">
+        <h2>Click a state on the map</h2>
+        <p>Select any country, kingdom or principality to learn about it.</p>
+      </div>
+
+      <div id="info-content" hidden>
+        <!-- The flag. script.js fills in its image from the "flag" field in entities.json -->
+        <img id="info-flag" class="flag" alt="" hidden>
+        <h2 id="info-name"></h2>
+        <p id="info-local-name" class="local-name"></p>
+        <p id="info-parent" class="parent"></p>
+
+        <dl>
+          <dt>Capital</dt>               <dd id="info-capital"></dd>
+          <dt>Government</dt>            <dd id="info-government"></dd>
+          <dt>Ruler</dt>                 <dd id="info-ruler"></dd>
+          <dt>Revolutionary status</dt>  <dd id="info-revolutionary-status"></dd>
+        </dl>
+
+        <h3>Historical summary</h3>
+        <p id="info-summary"></p>
+
+        <h3>Key events</h3>
+        <ul id="info-key-events"></ul>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Our JavaScript goes last, so the page above already exists when it runs -->
+  <script src="script.js"></script>
+</body>
+</html>

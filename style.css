@@ -1,0 +1,124 @@
+/* ---------- Basic page setup ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2b2118;
+  background: #f4ecd8;          /* old-paper colour */
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 0.75rem 1.25rem;
+  background: #3b2f25;
+  color: #f4ecd8;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+header p {
+  margin: 0.2rem 0 0;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+/* ---------- Layout: map on the left, panel on the right ---------- */
+main {
+  flex: 1;                      /* take up all remaining height */
+  display: flex;
+  min-height: 0;
+}
+
+#map {
+  flex: 1;
+  background: #b9cfd6;          /* sea colour – there are no modern map tiles underneath */
+}
+
+#info-panel {
+  width: 360px;
+  padding: 1.25rem;
+  overflow-y: auto;
+  border-left: 2px solid #3b2f25;
+}
+
+/* ---------- Info panel text ---------- */
+/* Flag at the top of the info panel */
+.flag {
+  width: 140px;
+  border: 1px solid #5a4632;
+  margin-bottom: 0.75rem;
+}
+
+#info-panel h2 {
+  margin-top: 0;
+}
+
+.local-name {
+  margin-top: -0.5rem;
+  font-style: italic;
+  color: #6b5a48;
+}
+
+.parent {
+  font-size: 0.9rem;
+  color: #6b5a48;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 0.75rem;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin: 0;
+}
+
+#info-events li {
+  margin-bottom: 0.4rem;
+}
+
+.parent a {
+  color: #7a1f1f;
+}
+
+/* The on/off box for extra layers */
+.leaflet-control-layers {
+  font-family: Georgia, serif;
+  background: #f4ecd8;
+}
+
+/* Tooltip that appears when hovering over a state */
+.leaflet-tooltip {
+  font-family: Georgia, serif;
+}
+
+/* ---------- Small screens: stack the panel under the map ---------- */
+@media (max-width: 800px) {
+  main {
+    flex-direction: column;
+  }
+  #info-panel {
+    width: auto;
+    height: 40%;
+    border-left: none;
+    border-top: 2px solid #3b2f25;
+  }
+}
+
+/* Remove the black box browsers draw around a shape after you click it */
+.leaflet-interactive:focus {
+  outline: none;
+}
