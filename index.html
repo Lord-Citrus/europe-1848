@@ -5,32 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Europe in 1848 – The Springtime of Nations</title>
 
-  <!-- Leaflet: the mapping library (its stylesheet first, then its JavaScript) -->
+  <!-- Leaflet -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-  <!-- Our own styles -->
+  <!-- own styles -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
     <h1>The Springtime of Nations</h1>
-    <p>An interactive map of Europe in 1848, the year revolution swept a continent</p>
+    <p>An interactive map of Europe in 1848, the year revolution swept across the continent.</p>
   </header>
 
   <main>
-    <!-- Leaflet draws the map inside this empty div -->
     <div id="map"></div>
 
-    <!-- The information panel. script.js fills it in when you click an entity. -->
+    <!-- information panel -->
     <aside id="info-panel">
-      <!-- The welcome panel: what visitors see first, and when they click "Back to overview" -->
+      <!-- welcome panel -->
       <div id="info-placeholder" class="welcome">
         <p class="welcome-year">1848</p>
         <h2>The Year Europe Rose Up</h2>
 
-        <p>In the spring of 1848, revolution spread across Europe faster than any army could march.
+        <p>In the spring of 1848, revolution spread across Europe faster than any army could.
           It began in Palermo in January and Paris in February. Within weeks, crowds were building
           barricades in Vienna, Berlin, Milan, Budapest and dozens of other cities.</p>
 
@@ -38,13 +37,12 @@
           nations like Germany, Italy and Hungary to govern themselves. Kings fled, ministers resigned,
           and new parliaments met for the first time.</p>
 
-        <p>Most of the revolutions were crushed within two years, but Europe was never the same.
-          Serfdom ended in the Austrian Empire, France gained voting rights for all men, and the
-          dreams of 1848 shaped the unification of Italy and Germany a generation later.</p>
+        <p>Many of the revolutions were crushed within two years, but Europe was never the same.
+          Ideologies became distinct and began to take root, people gained more rights, and the
+          dreams of 1848 shaped the unification of Italy and Germany only a generation later.</p>
 
         <h3>Where to start</h3>
         <div class="start-buttons">
-          <!-- data-id must match an id in entities.json. script.js makes these buttons work. -->
           <button data-id="kingdom_of_the_two_sicilies"><strong>Two Sicilies</strong><span>Where it all began</span></button>
           <button data-id="kingdom_of_france"><strong>France</strong><span>A king falls in three days</span></button>
           <button data-id="austrian_empire"><strong>Austrian Empire</strong><span>An empire on the brink</span></button>
@@ -63,9 +61,7 @@
       </div>
 
       <div id="info-content" hidden>
-        <!-- Takes the visitor back to the welcome panel -->
         <button id="back-to-overview" class="back-button">← Back to overview</button>
-        <!-- The flag. script.js fills in its image from the "flag" field in entities.json -->
         <img id="info-flag" class="flag" alt="" hidden>
         <h2 id="info-name"></h2>
         <p id="info-local-name" class="local-name"></p>
@@ -87,7 +83,6 @@
     </aside>
   </main>
 
-  <!-- Our JavaScript goes last, so the page above already exists when it runs -->
   <script src="script.js"></script>
 </body>
 </html>
