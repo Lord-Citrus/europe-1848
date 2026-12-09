@@ -1,4 +1,3 @@
-/* ---------- Basic page setup ---------- */
 * {
   box-sizing: border-box;
 }
@@ -7,7 +6,7 @@ body {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
   color: #2b2118;
-  background: #f4ecd8;          
+  background: #f4ecd8;
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -30,16 +29,15 @@ header p {
   opacity: 0.85;
 }
 
-/* ---------- Layout ---------- */
 main {
-  flex: 1;                      
+  flex: 1;
   display: flex;
   min-height: 0;
 }
 
 #map {
   flex: 1;
-  background: #b9cfd6;          
+  background: #b9cfd6;
 }
 
 #info-panel {
@@ -49,7 +47,6 @@ main {
   border-left: 2px solid #3b2f25;
 }
 
-/* ---------- Info panel text ---------- */
 .flag {
   width: 140px;
   border: 1px solid #5a4632;
@@ -102,7 +99,6 @@ dd {
   font-family: Georgia, serif;
 }
 
-/* ---------- Small screens ---------- */
 @media (max-width: 800px) {
   main {
     flex-direction: column;
@@ -119,13 +115,12 @@ dd {
   outline: none;
 }
 
-/* ---------- Welcome panel ---------- */
 .welcome-year {
   margin: 0;
   font-size: 3.5rem;
   font-weight: bold;
   line-height: 1;
-  color: #b5533c;            
+  color: #b5533c;
   letter-spacing: 0.05em;
 }
 
@@ -155,7 +150,7 @@ dd {
   padding: 0.6rem 0.7rem;
   font-family: Georgia, serif;
   color: #2b2118;
-  background: #e8d9b5;       
+  background: #e8d9b5;
   border: 1px solid #5a4632;
   border-radius: 4px;
   cursor: pointer;
@@ -174,7 +169,7 @@ dd {
 }
 
 .start-buttons button:hover {
-  background: #d9b77a;       
+  background: #d9b77a;
 }
 
 .tips {
@@ -186,9 +181,8 @@ dd {
   line-height: 1.45;
 }
 
-
 .back-button {
-  margin-bottom: 1rem;
+  margin-top: 1.5rem;
   padding: 0.3rem 0.6rem;
   font-family: Georgia, serif;
   font-size: 0.85rem;

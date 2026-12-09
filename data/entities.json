@@ -518,7 +518,7 @@
   "guernsey": {
     "name": "Bailiwick of Guernsey",
     "local_name": "Bailliage de Guernesey",
-    "flag": "flags/guernsey.png",
+    "flag": "flags/britain.png",
     "parent": "united_kingdom_of_great_britain_and_ireland",
     "capital": "St Peter Port",
     "government": "Self-Governing Crown Dependency",
@@ -564,7 +564,7 @@
   "hohenzollern_hechingen": {
     "name": "Principality of Hohenzollern-Hechingen",
     "local_name": "Fürstentum Hohenzollern-Hechingen",
-    "flag": "flags.hohenzollern.png",
+    "flag": "flags/hohenzollern.png",
     "parent": "german_confederation",
     "capital": "Hechingen",
     "government": "Sovereign Absolute Monarchy",
