@@ -122,3 +122,89 @@ dd {
 .leaflet-interactive:focus {
   outline: none;
 }
+
+/* ---------- Welcome panel (what visitors see first) ---------- */
+.welcome-year {
+  margin: 0;
+  font-size: 3.5rem;
+  font-weight: bold;
+  line-height: 1;
+  color: #b5533c;            /* same red as a selected state */
+  letter-spacing: 0.05em;
+}
+
+.welcome h2 {
+  margin: 0.2rem 0 1rem;
+  font-size: 1.6rem;
+}
+
+.welcome p {
+  line-height: 1.55;
+}
+
+.welcome h3 {
+  margin-top: 1.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #c9b99a;
+}
+
+/* The "Where to start" buttons, two per row */
+.start-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.start-buttons button {
+  text-align: left;
+  padding: 0.6rem 0.7rem;
+  font-family: Georgia, serif;
+  color: #2b2118;
+  background: #e8d9b5;       /* same colour as the states on the map */
+  border: 1px solid #5a4632;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.start-buttons button strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.start-buttons button span {
+  display: block;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #6b5a48;
+}
+
+.start-buttons button:hover {
+  background: #d9b77a;       /* same colour as a hovered state */
+}
+
+.tips {
+  padding-left: 1.1rem;
+}
+
+.tips li {
+  margin-bottom: 0.5rem;
+  line-height: 1.45;
+}
+
+/* "Back to overview" button at the top of each infobox */
+.back-button {
+  margin-bottom: 1rem;
+  padding: 0.3rem 0.6rem;
+  font-family: Georgia, serif;
+  font-size: 0.85rem;
+  color: #7a1f1f;
+  background: none;
+  border: 1px solid #7a1f1f;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background: #7a1f1f;
+  color: #f4ecd8;
+}

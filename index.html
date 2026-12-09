@@ -15,8 +15,8 @@
 <body>
 
   <header>
-    <h1>Europe in 1848</h1>
-    <p>The Revolutions of 1848 – the Springtime of Nations</p>
+    <h1>The Springtime of Nations</h1>
+    <p>An interactive map of Europe in 1848, the year revolution swept a continent</p>
   </header>
 
   <main>
@@ -25,12 +25,46 @@
 
     <!-- The information panel. script.js fills it in when you click an entity. -->
     <aside id="info-panel">
-      <div id="info-placeholder">
-        <h2>Click a state on the map</h2>
-        <p>Select any country, kingdom or principality to learn about it.</p>
+      <!-- The welcome panel: what visitors see first, and when they click "Back to overview" -->
+      <div id="info-placeholder" class="welcome">
+        <p class="welcome-year">1848</p>
+        <h2>The Year Europe Rose Up</h2>
+
+        <p>In the spring of 1848, revolution spread across Europe faster than any army could march.
+          It began in Palermo in January and Paris in February. Within weeks, crowds were building
+          barricades in Vienna, Berlin, Milan, Budapest and dozens of other cities.</p>
+
+        <p>They demanded constitutions, freedom of the press, an end to serfdom, and the right of
+          nations like Germany, Italy and Hungary to govern themselves. Kings fled, ministers resigned,
+          and new parliaments met for the first time.</p>
+
+        <p>Most of the revolutions were crushed within two years, but Europe was never the same.
+          Serfdom ended in the Austrian Empire, France gained voting rights for all men, and the
+          dreams of 1848 shaped the unification of Italy and Germany a generation later.</p>
+
+        <h3>Where to start</h3>
+        <div class="start-buttons">
+          <!-- data-id must match an id in entities.json. script.js makes these buttons work. -->
+          <button data-id="kingdom_of_the_two_sicilies"><strong>Two Sicilies</strong><span>Where it all began</span></button>
+          <button data-id="kingdom_of_france"><strong>France</strong><span>A king falls in three days</span></button>
+          <button data-id="austrian_empire"><strong>Austrian Empire</strong><span>An empire on the brink</span></button>
+          <button data-id="german_confederation"><strong>German Confederation</strong><span>The dream of one Germany</span></button>
+          <button data-id="kingdom_of_sardinia"><strong>Sardinia</strong><span>War for Italy</span></button>
+          <button data-id="duchy_of_schleswig"><strong>Schleswig</strong><span>Denmark and Germany at war</span></button>
+        </div>
+
+        <h3>How to explore</h3>
+        <ul class="tips">
+          <li><strong>Click any state</strong> to see its ruler, government and what 1848 meant for it.</li>
+          <li><strong>Follow "Part of" links</strong> to see whole empires and the lands they ruled.</li>
+          <li><strong>Tick "German Confederation"</strong> in the map's corner to see the alliance of 39 German states.</li>
+          <li><strong>Zoom in</strong> to find tiny states like Monaco, San Marino and Liechtenstein.</li>
+        </ul>
       </div>
 
       <div id="info-content" hidden>
+        <!-- Takes the visitor back to the welcome panel -->
+        <button id="back-to-overview" class="back-button">← Back to overview</button>
         <!-- The flag. script.js fills in its image from the "flag" field in entities.json -->
         <img id="info-flag" class="flag" alt="" hidden>
         <h2 id="info-name"></h2>

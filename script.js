@@ -64,20 +64,17 @@ let selectedShapes = [];   // the shapes that are currently highlighted
 
 // Fill the side panel with information about one entity.
 function showInfo(id) {
-  const info = entities[id];
-
   // If there's no entry for this id, show a helpful message instead of crashing.
-  if (!info) {
-    document.getElementById('info-placeholder').hidden = false;
-    document.getElementById('info-content').hidden = true;
-    document.getElementById('info-placeholder').innerHTML =
-      '<h2>No information yet</h2><p>Add an entry for "' + id + '" in entities.json.</p>';
-    return;
-  }
+  const info = entities[id] || {
+    name: 'No information yet',
+    summary: 'Add an entry for "' + id + '" in entities.json.',
+    key_events: []
+  };
 
-  // Swap the placeholder message for the real content.
+  // Swap the welcome panel for the state's information, and scroll the panel to the top.
   document.getElementById('info-placeholder').hidden = true;
   document.getElementById('info-content').hidden = false;
+  document.getElementById('info-panel').scrollTop = 0;
 
   // Put the text into each element. "|| '—'" means: if it's empty, show a dash.
   document.getElementById('info-name').textContent = info.name;
@@ -233,6 +230,30 @@ function selectEntity(id) {
 }
 
 
+// Go back to the welcome panel and clear any highlighted shapes.
+function showWelcome() {
+  for (const shape of selectedShapes) {
+    resetLayerStyle(shape);
+  }
+  selectedShapes = [];
+  document.getElementById('info-content').hidden = true;
+  document.getElementById('info-placeholder').hidden = false;
+  document.getElementById('info-panel').scrollTop = 0;
+}
+
+// Make the "Where to start" buttons and the "Back to overview" button work.
+// Each start button has a data-id (e.g. data-id="kingdom_of_france") saying which entity to open.
+function setUpButtons() {
+  const startButtons = document.querySelectorAll('.start-buttons button');
+  for (const button of startButtons) {
+    button.addEventListener('click', function () {
+      selectEntity(button.dataset.id);
+    });
+  }
+  document.getElementById('back-to-overview').addEventListener('click', showWelcome);
+}
+
+
 // ---------- 6. What happens for each individual shape ----------
 
 // Leaflet calls this function once for every shape in a GeoJSON file.
@@ -299,6 +320,9 @@ async function loadMap() {
   });
 
   await loadOverlays();
+
+  // The buttons only work once the map and entities have loaded.
+  setUpButtons();
 }
 
 
