@@ -85,7 +85,7 @@
   "bergedorf": {
     "name": "Bergedorf",
     "local_name": "Beiderstädtisches Amt Bergedorf",
-    "flag": "",
+    "flag": "flags/bergedorf.png",
     "parent": ["free_and_hanseatic_city_of_lubeck", "free_and_hanseatic_city_of_hamburg"],
     "capital": "Bergedorf",
     "government": "Condominium of Hamburg and Lübeck",
@@ -157,6 +157,20 @@
     "key_events": [
       "10 July: Governor Sir Richard More O'Ferrall sends a pivotal dispatch to Colonial Secretary Earl Grey warning that revolutions in nearby Sicily and Italy have heightened Maltese demands for political representation.",
       "December: Governor More O'Ferrall submits formal constitutional proposals to London to expand the Council of Government with elected Maltese members, laying the groundwork for the 1849 Constitution."
+    ]
+  },
+   "couto_misto": {
+    "name": "Couto Misto",
+    "local_name": "Couto Mixto",
+    "flag": "flags/couto_misto.png",
+    "parent": null,
+    "capital": "Santiago de Rubiás",
+    "government": "Independent Self-Governing Microstate",
+    "ruler": "Elected Judge (Juiz) and council of village heads",
+    "revolutionary_status": "Unaffected by the revolutions, continuing as a tiny self-governing territory between Spain and Portugal",
+    "summary": "The territory of three villages on the border between Spain and Portugal belonged to neither country. Its residents elected their own judge, paid no taxes to either kingdom, and could choose Spanish or Portuguese nationality, a status it kept until it was partitioned in 1864.",
+    "key_events": [
+      "1848: Couto Misto keeps its independent status, which lasts until the Treaty of Lisbon divides it between Spain and Portugal in 1864."
     ]
   },
   "denmark": {
