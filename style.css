@@ -7,7 +7,7 @@ body {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
   color: #2b2118;
-  background: #f4ecd8;          /* old-paper colour */
+  background: #f4ecd8;          
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -30,16 +30,16 @@ header p {
   opacity: 0.85;
 }
 
-/* ---------- Layout: map on the left, panel on the right ---------- */
+/* ---------- Layout ---------- */
 main {
-  flex: 1;                      /* take up all remaining height */
+  flex: 1;                      
   display: flex;
   min-height: 0;
 }
 
 #map {
   flex: 1;
-  background: #b9cfd6;          /* sea colour – there are no modern map tiles underneath */
+  background: #b9cfd6;          
 }
 
 #info-panel {
@@ -50,7 +50,6 @@ main {
 }
 
 /* ---------- Info panel text ---------- */
-/* Flag at the top of the info panel */
 .flag {
   width: 140px;
   border: 1px solid #5a4632;
@@ -94,18 +93,16 @@ dd {
   color: #7a1f1f;
 }
 
-/* The on/off box for extra layers */
 .leaflet-control-layers {
   font-family: Georgia, serif;
   background: #f4ecd8;
 }
 
-/* Tooltip that appears when hovering over a state */
 .leaflet-tooltip {
   font-family: Georgia, serif;
 }
 
-/* ---------- Small screens: stack the panel under the map ---------- */
+/* ---------- Small screens ---------- */
 @media (max-width: 800px) {
   main {
     flex-direction: column;
@@ -118,18 +115,17 @@ dd {
   }
 }
 
-/* Remove the black box browsers draw around a shape after you click it */
 .leaflet-interactive:focus {
   outline: none;
 }
 
-/* ---------- Welcome panel (what visitors see first) ---------- */
+/* ---------- Welcome panel ---------- */
 .welcome-year {
   margin: 0;
   font-size: 3.5rem;
   font-weight: bold;
   line-height: 1;
-  color: #b5533c;            /* same red as a selected state */
+  color: #b5533c;            
   letter-spacing: 0.05em;
 }
 
@@ -148,7 +144,6 @@ dd {
   border-bottom: 1px solid #c9b99a;
 }
 
-/* The "Where to start" buttons, two per row */
 .start-buttons {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -160,7 +155,7 @@ dd {
   padding: 0.6rem 0.7rem;
   font-family: Georgia, serif;
   color: #2b2118;
-  background: #e8d9b5;       /* same colour as the states on the map */
+  background: #e8d9b5;       
   border: 1px solid #5a4632;
   border-radius: 4px;
   cursor: pointer;
@@ -179,7 +174,7 @@ dd {
 }
 
 .start-buttons button:hover {
-  background: #d9b77a;       /* same colour as a hovered state */
+  background: #d9b77a;       
 }
 
 .tips {
@@ -191,7 +186,7 @@ dd {
   line-height: 1.45;
 }
 
-/* "Back to overview" button at the top of each infobox */
+
 .back-button {
   margin-bottom: 1rem;
   padding: 0.3rem 0.6rem;
