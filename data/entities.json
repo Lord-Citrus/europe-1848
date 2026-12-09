@@ -85,7 +85,7 @@
   "bergedorf": {
     "name": "Bergedorf",
     "local_name": "Beiderstädtisches Amt Bergedorf",
-    "flag": "flags/bergedorf.png",
+    "flag": "bergedorf.png",
     "parent": ["free_and_hanseatic_city_of_lubeck", "free_and_hanseatic_city_of_hamburg"],
     "capital": "Bergedorf",
     "government": "Condominium of Hamburg and Lübeck",
@@ -162,7 +162,7 @@
    "couto_misto": {
     "name": "Couto Misto",
     "local_name": "Couto Mixto",
-    "flag": "flags/couto_misto.png",
+    "flag": "couto_misto.png",
     "parent": null,
     "capital": "Santiago de Rubiás",
     "government": "Independent Self-Governing Microstate",
